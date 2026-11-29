@@ -1,0 +1,2476 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>橘七帶你玩名古屋 🐾 BIGBANG VIP 5天4夜全攻略</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Noto+Sans+TC:wght@400;500;700;900&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    /* Self-contained utility & theme styles so the file works 100% offline in Files / Safari */
+    *, *::before, *::after { box-sizing: border-box; }
+    :root {
+      --cream: #FFFDF9;
+      --cream-dark: #FFEEDB;
+      --tangerine: #FF8C42;
+      --tangerine-dark: #E06D22;
+      --vip-gold: #F5D061;
+      --vip-black: #1A1A1D;
+      --caramel: #3D2C2E;
+      --caramel-light: #6E5255;
+      --matcha: #6BA368;
+      --matcha-light: #E7F4E6;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--cream);
+      color: var(--caramel);
+      font-family: "Noto Sans TC", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+      background-image: radial-gradient(#F8DFC2 1.6px, transparent 1.6px);
+      background-size: 20px 20px;
+      -webkit-tap-highlight-color: transparent;
+      padding-bottom: 6rem;
+    }
+
+    .font-pixel { font-family: "DotGothic16", "Noto Sans TC", sans-serif; }
+    .hidden { display: none !important; }
+    .block { display: block; }
+    .inline-block { display: inline-block; }
+    .inline-flex { display: inline-flex; }
+    .flex { display: flex; }
+    .flex-col { flex-direction: column; }
+    .flex-wrap { flex-wrap: wrap; }
+    .flex-1 { flex: 1 1 0%; }
+    .flex-shrink-0 { flex-shrink: 0; }
+    .items-center { align-items: center; }
+    .items-start { align-items: flex-start; }
+    .justify-between { justify-content: space-between; }
+    .justify-center { justify-content: center; }
+    .grid { display: grid; }
+    .grid-cols-1 { grid-template-columns: repeat(1, minmax(0, 1fr)); }
+    .gap-1 { gap: 0.25rem; }
+    .gap-1\.5 { gap: 0.375rem; }
+    .gap-2 { gap: 0.5rem; }
+    .gap-2\.5 { gap: 0.625rem; }
+    .gap-3 { gap: 0.75rem; }
+    .gap-4 { gap: 1rem; }
+    .space-y-2 > * + * { margin-top: 0.5rem; }
+    .space-y-2\.5 > * + * { margin-top: 0.625rem; }
+    .space-y-3 > * + * { margin-top: 0.75rem; }
+    .space-y-4 > * + * { margin-top: 1rem; }
+    .space-y-5 > * + * { margin-top: 1.25rem; }
+    .space-y-6 > * + * { margin-top: 1.5rem; }
+
+    .w-full { width: 100%; }
+    .w-6 { width: 1.5rem; }
+    .h-6 { height: 1.5rem; }
+    .w-7 { width: 1.75rem; }
+    .h-7 { height: 1.75rem; }
+    .w-8 { width: 2rem; }
+    .h-8 { height: 2rem; }
+    .w-9 { width: 2.25rem; }
+    .h-9 { height: 2.25rem; }
+    .w-16 { width: 4rem; }
+    .w-20 { width: 5rem; }
+    .h-20 { height: 5rem; }
+    .w-24 { width: 6rem; }
+    .h-24 { height: 6rem; }
+    .w-36 { width: 9rem; }
+    .h-36 { height: 9rem; }
+    .w-60 { width: 15rem; }
+    .h-60 { height: 15rem; }
+    .max-w-3xl { max-width: 48rem; }
+    .max-w-md { max-width: 28rem; }
+    .mx-auto { margin-left: auto; margin-right: auto; }
+    .mx-4 { margin-left: 1rem; margin-right: 1rem; }
+    .mx-0\.5 { margin-left: 0.125rem; margin-right: 0.125rem; }
+    .-mx-4 { margin-left: -1rem; margin-right: -1rem; }
+    .mt-0\.5 { margin-top: 0.125rem; }
+    .mt-1 { margin-top: 0.25rem; }
+    .mt-1\.5 { margin-top: 0.375rem; }
+    .mt-2\.5 { margin-top: 0.625rem; }
+    .mt-3 { margin-top: 0.75rem; }
+    .mt-4 { margin-top: 1rem; }
+    .mb-1 { margin-bottom: 0.25rem; }
+    .mb-1\.5 { margin-bottom: 0.375rem; }
+    .mb-2 { margin-bottom: 0.5rem; }
+    .mb-2\.5 { margin-bottom: 0.625rem; }
+    .my-0\.5 { margin-top: 0.125rem; margin-bottom: 0.125rem; }
+    .pt-0\.5 { padding-top: 0.125rem; }
+    .pt-1 { padding-top: 0.25rem; }
+    .pt-2 { padding-top: 0.5rem; }
+    .pt-5 { padding-top: 1.25rem; }
+    .pb-1 { padding-bottom: 0.25rem; }
+    .pb-1\.5 { padding-bottom: 0.375rem; }
+    .pb-4 { padding-bottom: 1rem; }
+    .pb-5 { padding-bottom: 1.25rem; }
+    .pl-12 { padding-left: 3rem; }
+    .p-1 { padding: 0.25rem; }
+    .p-1\.5 { padding: 0.375rem; }
+    .p-3 { padding: 0.75rem; }
+    .p-3\.5 { padding: 0.875rem; }
+    .p-4 { padding: 1rem; }
+    .p-5 { padding: 1.25rem; }
+    .p-6 { padding: 1.5rem; }
+    .px-1\.5 { padding-left: 0.375rem; padding-right: 0.375rem; }
+    .px-2 { padding-left: 0.5rem; padding-right: 0.5rem; }
+    .px-2\.5 { padding-left: 0.625rem; padding-right: 0.625rem; }
+    .px-3 { padding-left: 0.75rem; padding-right: 0.75rem; }
+    .px-3\.5 { padding-left: 0.875rem; padding-right: 0.875rem; }
+    .px-4 { padding-left: 1rem; padding-right: 1rem; }
+    .py-0\.5 { padding-top: 0.125rem; padding-bottom: 0.125rem; }
+    .py-1 { padding-top: 0.25rem; padding-bottom: 0.25rem; }
+    .py-1\.5 { padding-top: 0.375rem; padding-bottom: 0.375rem; }
+    .py-2 { padding-top: 0.5rem; padding-bottom: 0.5rem; }
+    .py-2\.5 { padding-top: 0.625rem; padding-bottom: 0.625rem; }
+    .py-3 { padding-top: 0.75rem; padding-bottom: 0.75rem; }
+    .py-4 { padding-top: 1rem; padding-bottom: 1rem; }
+    .py-6 { padding-top: 1.5rem; padding-bottom: 1.5rem; }
+
+    .text-left { text-align: left; }
+    .text-center { text-align: center; }
+    .text-right { text-align: right; }
+    .text-\[9px\] { font-size: 9px; }
+    .text-\[10px\] { font-size: 10px; }
+    .text-\[11px\] { font-size: 11px; }
+    .text-xs { font-size: 0.75rem; }
+    .text-sm { font-size: 0.875rem; }
+    .text-base { font-size: 1rem; }
+    .text-lg { font-size: 1.125rem; }
+    .text-xl { font-size: 1.25rem; }
+    .text-2xl { font-size: 1.5rem; }
+    .text-5xl { font-size: 3rem; }
+    .font-bold { font-weight: 700; }
+    .font-extrabold { font-weight: 800; }
+    .font-black { font-weight: 900; }
+    .leading-none { line-height: 1; }
+    .leading-tight { line-height: 1.25; }
+    .leading-snug { line-height: 1.375; }
+    .leading-relaxed { line-height: 1.625; }
+    .tracking-wide { letter-spacing: 0.025em; }
+    .whitespace-nowrap { white-space: nowrap; }
+    .truncate { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .line-through { text-decoration: line-through; }
+    .select-none { user-select: none; }
+    .select-all { user-select: all; }
+    .cursor-pointer { cursor: pointer; }
+    .cursor-move { cursor: move; }
+    .overflow-hidden { overflow: hidden; }
+    .overflow-x-auto { overflow-x: auto; }
+    .object-contain { object-fit: contain; }
+
+    .rounded { border-radius: 0.25rem; }
+    .rounded-md { border-radius: 0.375rem; }
+    .rounded-lg { border-radius: 0.5rem; }
+    .rounded-xl { border-radius: 0.75rem; }
+    .rounded-2xl { border-radius: 1rem; }
+    .rounded-3xl { border-radius: 1.5rem; }
+    .rounded-full { border-radius: 9999px; }
+
+    .border { border-width: 1px; border-style: solid; }
+    .border-2 { border-width: 2px; border-style: solid; }
+    .border-2\.5 { border-width: 2.5px; border-style: solid; }
+    .border-3 { border-width: 3px; border-style: solid; }
+    .border-b-2 { border-bottom-width: 2px; border-bottom-style: solid; }
+    .border-b-3 { border-bottom-width: 3px; border-bottom-style: solid; }
+    .border-b-4 { border-bottom-width: 4px; border-bottom-style: solid; }
+    .border-t { border-top-width: 1px; border-top-style: solid; }
+    .border-t-2 { border-top-width: 2px; border-top-style: solid; }
+    .border-dashed { border-style: dashed; }
+
+    .border-caramel { border-color: var(--caramel); }
+    .border-vipGold { border-color: var(--vip-gold); }
+    .border-vipBlack { border-color: var(--vip-black); }
+    .border-tangerine { border-color: var(--tangerine); }
+    .border-cream { border-color: var(--cream); }
+
+    .bg-white { background-color: #FFFFFF; }
+    .bg-cream { background-color: var(--cream); }
+    .bg-creamDark { background-color: var(--cream-dark); }
+    .bg-tangerine { background-color: var(--tangerine); }
+    .bg-tangerineDark { background-color: var(--tangerine-dark); }
+    .bg-vipBlack { background-color: var(--vip-black); }
+    .bg-vipGold { background-color: var(--vip-gold); }
+    .bg-caramel { background-color: var(--caramel); }
+    .bg-matcha { background-color: var(--matcha); }
+    .bg-matchaLight { background-color: var(--matcha-light); }
+    .bg-\[\#FF8C42\] { background-color: #FF8C42; }
+    .bg-\[\#1A1A1D\] { background-color: #1A1A1D; }
+    .bg-\[\#E07A5F\] { background-color: #E07A5F; }
+    .bg-\[\#6BA368\] { background-color: #6BA368; }
+    .bg-\[\#FFF9F0\] { background-color: #FFF9F0; }
+    .bg-\[\#FFF6E5\] { background-color: #FFF6E5; }
+    .bg-\[\#FFF0E5\] { background-color: #FFF0E5; }
+    .bg-\[\#F3EFE8\] { background-color: #F3EFE8; }
+    .bg-\[\#E0F2FE\] { background-color: #E0F2FE; }
+    .bg-\[\#0369A1\] { background-color: #0369A1; }
+    .bg-\[\#E3F2FD\] { background-color: #E3F2FD; }
+    .bg-\[\#E8F5E9\] { background-color: #E8F5E9; }
+    .bg-\[\#FCE4EC\] { background-color: #FCE4EC; }
+    .bg-\[\#F3E5F5\] { background-color: #F3E5F5; }
+    .bg-\[\#FFE5E5\] { background-color: #FFE5E5; }
+    .bg-gradient-to-br { background: linear-gradient(135deg, #FFF5E4 0%, #FFFDF9 50%, #FFE4C4 100%); }
+
+    .text-white { color: #FFFFFF; }
+    .text-cream { color: var(--cream); }
+    .text-caramel { color: var(--caramel); }
+    .text-caramelLight { color: var(--caramel-light); }
+    .text-tangerine { color: var(--tangerine); }
+    .text-tangerineDark { color: var(--tangerine-dark); }
+    .text-vipGold { color: var(--vip-gold); }
+    .text-vipBlack { color: var(--vip-black); }
+    .text-\[\#0369A1\] { color: #0369A1; }
+    .text-\[\#0C4A6E\] { color: #0C4A6E; }
+    .text-\[\#1565C0\] { color: #1565C0; }
+    .text-\[\#D84315\] { color: #D84315; }
+    .text-\[\#2E7D32\] { color: #2E7D32; }
+    .text-\[\#C2185B\] { color: #C2185B; }
+    .text-\[\#6A1B9A\] { color: #6A1B9A; }
+    .text-transparent { color: transparent; }
+
+    .relative { position: relative; }
+    .absolute { position: absolute; }
+    .sticky { position: sticky; }
+    .fixed { position: fixed; }
+    .inset-0 { top: 0; right: 0; bottom: 0; left: 0; }
+    .top-0 { top: 0; }
+    .top-3 { top: 0.75rem; }
+    .top-\[62px\] { top: 62px; }
+    .left-1\.5 { left: 0.375rem; }
+    .left-2 { left: 0.5rem; }
+    .left-1\/2 { left: 50%; }
+    .bottom-6 { bottom: 1.5rem; }
+    .-bottom-2 { bottom: -0.5rem; }
+    .-bottom-2\.5 { bottom: -0.625rem; }
+    .-right-2 { right: -0.5rem; }
+    .-translate-x-1\/2 { transform: translateX(-50%); }
+    .z-10 { z-index: 10; }
+    .z-30 { z-index: 30; }
+    .z-40 { z-index: 40; }
+    .z-50 { z-index: 50; }
+    .opacity-0 { opacity: 0; }
+    .opacity-15 { opacity: 0.15; }
+    .opacity-70 { opacity: 0.7; }
+    .opacity-75 { opacity: 0.75; }
+    .opacity-80 { opacity: 0.8; }
+    .opacity-95 { opacity: 0.95; }
+    .opacity-100 { opacity: 1; }
+    .pointer-events-none { pointer-events: none; }
+    .transition-all { transition: all 0.15s ease; }
+    .transition-colors { transition: background-color 0.15s ease, color 0.15s ease; }
+    .transition-transform { transition: transform 0.15s ease; }
+    .shadow-sm { box-shadow: 0 1px 2px rgba(0,0,0,0.06); }
+    .shadow-xl { box-shadow: 0 10px 25px rgba(0,0,0,0.2); }
+    .shadow-\[2px_2px_0px_\#3D2C2E\] { box-shadow: 2px 2px 0px #3D2C2E; }
+    .shadow-\[3px_3px_0px_\#3D2C2E\] { box-shadow: 3px 3px 0px #3D2C2E; }
+    .shadow-\[4px_4px_0px_\#3D2C2E\] { box-shadow: 4px 4px 0px #3D2C2E; }
+
+    button, a { cursor: pointer; touch-action: manipulation; }
+    a { text-decoration: none; }
+
+    @media (min-width: 640px) {
+      .sm\:flex-row { flex-direction: row; }
+      .sm\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .sm\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .sm\:inline { display: inline; }
+      .sm\:hidden { display: none; }
+      .sm\:block { display: block; }
+      .sm\:text-left { text-align: left; }
+      .sm\:justify-start { justify-content: flex-start; }
+      .sm\:self-center { align-self: center; }
+      .sm\:w-40 { width: 10rem; }
+      .sm\:h-40 { height: 10rem; }
+      .sm\:w-24 { width: 6rem; }
+      .sm\:h-24 { height: 6rem; }
+      .sm\:p-5 { padding: 1.25rem; }
+      .sm\:p-6 { padding: 1.5rem; }
+      .sm\:px-6 { padding-left: 1.5rem; padding-right: 1.5rem; }
+      .sm\:mx-6 { margin-left: 1.5rem; margin-right: 1.5rem; }
+      .sm\:text-xs { font-size: 0.75rem; }
+      .sm\:text-sm { font-size: 0.875rem; }
+      .sm\:text-lg { font-size: 1.125rem; }
+      .sm\:text-xl { font-size: 1.25rem; }
+    }
+
+    .pixel-card {
+      border: 3px solid #3D2C2E;
+      box-shadow: 4px 4px 0px #3D2C2E;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .pixel-btn {
+      border: 2.5px solid #3D2C2E;
+      box-shadow: 3px 3px 0px #3D2C2E;
+      transition: all 0.12s ease;
+    }
+    .pixel-btn:hover {
+      transform: translate(-1px, -1px);
+      box-shadow: 4px 4px 0px #3D2C2E;
+    }
+    .pixel-btn:active {
+      transform: translate(2px, 2px);
+      box-shadow: 1px 1px 0px #3D2C2E;
+    }
+
+    .vip-card {
+      background: linear-gradient(135deg, #1A1A1D 0%, #2B2429 60%, #3B2F1D 100%);
+      border: 3px solid #F5D061;
+      box-shadow: 4px 4px 0px #3D2C2E, 0 0 18px rgba(245, 208, 97, 0.45);
+      color: #FFFDF9;
+    }
+
+    @keyframes crownPulse {
+      0%, 100% { transform: scale(1) rotate(-2deg); filter: drop-shadow(0 0 4px rgba(245, 208, 97, 0.8)); }
+      50% { transform: scale(1.08) rotate(2deg); filter: drop-shadow(0 0 10px rgba(245, 208, 97, 1)); }
+    }
+    .crown-glow {
+      animation: crownPulse 2.2s ease-in-out infinite;
+    }
+
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    @keyframes floatCat {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-4px) rotate(1deg); }
+    }
+    .cat-float {
+      animation: floatCat 3.2s ease-in-out infinite;
+    }
+
+    @keyframes popIn {
+      0% { transform: scale(0.94); opacity: 0; }
+      70% { transform: scale(1.015); opacity: 1; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+    .pop-in {
+      animation: popIn 0.25s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+    }
+
+    .timeline-line::before {
+      content: '';
+      position: absolute;
+      left: 21px;
+      top: 36px;
+      bottom: -18px;
+      width: 3px;
+      background-image: linear-gradient(to bottom, #3D2C2E 50%, transparent 50%);
+      background-size: 3px 10px;
+      z-index: 0;
+    }
+    .timeline-item:last-child .timeline-line::before {
+      display: none;
+    }
+
+    /* Die-cut sticker white border effect for uploaded Ju-Qi stickers */
+    .juqi-sticker-frame img {
+      filter: drop-shadow(0 0 2px #FFFFFF) drop-shadow(0 0 2px #FFFFFF) drop-shadow(0 3px 5px rgba(61, 44, 46, 0.35));
+    }
+  </style>
+</head>
+<body class="min-h-screen pb-24 selection:bg-tangerine selection:text-white">
+
+  <!-- Hidden File Input for Custom Ju-Qi Photo/Sticker Upload -->
+  <input type="file" id="juqi-file-input" accept="image/*" class="hidden" onchange="handleCustomImageUpload(event)" />
+
+  <!-- Quick-Look / File Viewer Helper Banner (Visible until JS runs; stays helpful if opened in restricted preview) -->
+  <div id="browser-tip-banner" style="background:#1A1A1D;color:#F5D061;padding:10px 14px;font-size:12px;font-weight:700;text-align:center;border-bottom:2px solid #F5D061;">
+    💡 如果按鈕點不動：代表目前在「檔案/LINE 唯讀預覽」，請按右上角分享鈕選擇 <span style="background:#FF8C42;color:#FFF;padding:2px 6px;border-radius:6px;">用 Safari / Chrome 開啟</span> 即可正常點擊！
+  </div>
+
+  <!-- Top Sticky Header -->
+  <header class="sticky top-0 z-40 bg-cream/95 backdrop-blur-md border-b-4 border-caramel px-4 py-2.5 shadow-sm">
+    <div class="max-w-3xl mx-auto flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5">
+        <span class="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-tangerine text-white font-pixel text-lg border-2 border-caramel shadow-[2px_2px_0px_#3D2C2E]">
+          七
+        </span>
+        <div>
+          <h1 class="font-pixel text-base sm:text-lg font-bold text-caramel leading-tight tracking-wide">
+            名古屋 5天4夜 VIP 朝聖之旅 🐾
+          </h1>
+          <p class="text-[11px] sm:text-xs font-bold text-caramelLight">
+            12/04 (五) – 12/08 (二) ‧ 橘七專屬地陪手帳
+          </p>
+        </div>
+      </div>
+
+      <!-- Export Shareable HTML + Trip Progress Counter -->
+      <div class="flex items-center gap-2">
+        <button
+          onclick="exportShareableHtml()"
+          class="pixel-btn bg-vipGold hover:bg-tangerine hover:text-white text-vipBlack font-pixel text-xs font-bold px-2.5 py-1.5 rounded-xl flex items-center gap-1"
+          title="把你換好的橘七貼圖打包進獨立網頁檔，傳給朋友或上傳網址都能直接看！"
+        >
+          <span>💾</span>
+          <span class="hidden sm:inline">匯出分享版網頁</span>
+          <span class="sm:hidden">匯出分享</span>
+        </button>
+
+        <div class="bg-creamDark border-2 border-caramel rounded-xl px-2.5 py-1 text-right shadow-[2px_2px_0px_#3D2C2E]">
+          <div class="text-[10px] font-bold text-caramelLight leading-none">踩點進度</div>
+          <div class="font-pixel text-sm font-bold text-tangerineDark leading-tight">
+            <span id="completed-count">0</span>/<span id="total-count">0</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-3xl mx-auto px-4 pt-5 space-y-5">
+
+    <!-- Hero Banner & Custom Ju-Qi Sticker Mascot -->
+    <section class="pixel-card bg-gradient-to-br from-[#FFF5E4] via-[#FFFDF9] to-[#FFE4C4] rounded-3xl p-4 sm:p-5 relative overflow-hidden">
+      <div class="flex flex-wrap items-center justify-between gap-2 text-[11px] font-pixel text-caramelLight/80 mb-2.5 pb-1.5 border-b-2 border-dashed border-caramel/20">
+        <span>🏯 名古屋城 ‧ 🍤 炸蝦鰻魚飯 ‧ 👑 巨蛋皇冠海</span>
+        <button
+          onclick="exportShareableHtml()"
+          class="bg-caramel hover:bg-tangerine text-cream px-2.5 py-0.5 rounded-full text-[10px] font-bold transition-colors"
+        >
+          📤 換好照片點此一鍵打包分享
+        </button>
+      </div>
+
+      <div class="flex flex-col sm:flex-row items-center gap-4 sm:gap-5">
+        <!-- Interactive Sticker Frame (Supports direct upload + cropper for sticker sheets!) -->
+        <div class="relative flex-shrink-0">
+          <div
+            id="hero-avatar-box"
+            onclick="triggerUploadForSlot(currentMoodKey)"
+            class="juqi-sticker-frame w-36 h-36 sm:w-40 sm:h-40 rounded-2xl bg-[#FFF9F0] border-3 border-caramel shadow-[4px_4px_0px_#3D2C2E] p-1.5 flex items-center justify-center overflow-hidden cat-float cursor-pointer group"
+            title="點擊放入你的橘七貼圖或照片（支援多宮格貼圖裁切！）"
+          >
+            <!-- Rendered by JS -->
+          </div>
+          <button
+            onclick="triggerUploadForSlot(currentMoodKey)"
+            class="absolute -bottom-2.5 left-1/2 -translate-x-1/2 whitespace-nowrap bg-tangerine hover:bg-caramel text-white font-pixel text-[11px] px-3 py-0.5 rounded-full border-2 border-caramel shadow-[2px_2px_0px_#3D2C2E] transition-colors"
+          >
+            📸 放入橘七貼圖
+          </button>
+        </div>
+
+        <!-- Speech Bubble & Fortune Drawer -->
+        <div class="flex-1 w-full text-center sm:text-left space-y-2.5">
+          <div class="flex flex-wrap items-center justify-center sm:justify-start gap-1.5">
+            <span class="inline-flex items-center gap-1 bg-matchaLight text-caramel font-pixel text-xs px-2.5 py-0.5 rounded-full border-2 border-caramel">
+              🐱 專屬地陪：橘七
+            </span>
+            <span class="inline-flex items-center gap-1 bg-vipBlack text-vipGold font-pixel text-xs px-2.5 py-0.5 rounded-full border-2 border-caramel">
+              👑 BIGBANG 巨蛋兩日參戰
+            </span>
+          </div>
+
+          <!-- Interactive Fortune Speech Bubble -->
+          <div id="speech-bubble" class="bg-white border-2.5 border-caramel rounded-2xl p-3.5 shadow-[3px_3px_0px_#3D2C2E]">
+            <div class="flex items-start justify-between gap-2">
+              <div class="text-left">
+                <div class="flex flex-wrap items-center gap-1.5 mb-1">
+                  <span id="fortune-level" class="inline-block bg-vipBlack text-vipGold font-pixel text-[11px] px-2 py-0.5 rounded-md font-bold">
+                    ✨ 大吉・皇冠海運勢
+                  </span>
+                  <span id="fortune-tag" class="text-[11px] font-bold text-tangerineDark">
+                    #VIP應援滿格
+                  </span>
+                </div>
+                <p id="quote-text" class="text-xs sm:text-sm font-bold text-caramel leading-relaxed">
+                  「皇冠手燈電量滿格！Day 2 巨蛋、Day 3 二刷巨蛋、Day 4 包車直達飛驒高山吃和牛，這趟運勢直接封神喵！」
+                </p>
+              </div>
+              <button
+                onclick="drawDailyFortune()"
+                class="flex-shrink-0 bg-tangerine hover:bg-tangerineDark text-white px-2.5 py-2 rounded-xl border-2 border-caramel text-xs font-pixel shadow-[2px_2px_0px_#3D2C2E] active:translate-y-0.5 transition-all"
+              >
+                🔮 抽今日運勢籤
+              </button>
+            </div>
+          </div>
+
+          <!-- 5 Sticker Slots Switcher -->
+          <div class="flex flex-wrap items-center justify-center sm:justify-start gap-1.5 pt-0.5">
+            <button onclick="setHeroMood('vip')" id="mood-btn-vip" class="mood-btn px-2 py-1 rounded-xl bg-vipBlack text-vipGold border-2 border-caramel font-pixel text-xs shadow-[2px_2px_0px_#3D2C2E]">
+              👑 皇冠海
+            </button>
+            <button onclick="setHeroMood('travel')" id="mood-btn-travel" class="mood-btn px-2 py-1 rounded-xl bg-white text-caramel border-2 border-caramel font-pixel text-xs shadow-[2px_2px_0px_#3D2C2E]">
+              ✈️ 出發名古屋
+            </button>
+            <button onclick="setHeroMood('food')" id="mood-btn-food" class="mood-btn px-2 py-1 rounded-xl bg-white text-caramel border-2 border-caramel font-pixel text-xs shadow-[2px_2px_0px_#3D2C2E]">
+              🍤 真香吃貨
+            </button>
+            <button onclick="setHeroMood('sightseeing')" id="mood-btn-sightseeing" class="mood-btn px-2 py-1 rounded-xl bg-white text-caramel border-2 border-caramel font-pixel text-xs shadow-[2px_2px_0px_#3D2C2E]">
+              🏯 到此一遊
+            </button>
+            <button onclick="setHeroMood('shopping')" id="mood-btn-shopping" class="mood-btn px-2 py-1 rounded-xl bg-white text-caramel border-2 border-caramel font-pixel text-xs shadow-[2px_2px_0px_#3D2C2E]">
+              🛍️ 買爆伴手禮
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Primary 5-Tab Navigation Bar -->
+    <nav class="sticky top-[62px] z-30 bg-cream/95 backdrop-blur-sm py-2 -mx-4 px-4 border-b-2 border-caramel/20">
+      <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+        <button data-main-tab="itinerary" onclick="switchMainTab('itinerary')" class="main-tab-btn pixel-btn flex-shrink-0 px-3.5 py-2 rounded-xl font-pixel text-xs sm:text-sm font-bold bg-tangerine text-white">
+          📅 每日行程
+        </button>
+        <button data-main-tab="food" onclick="switchMainTab('food')" class="main-tab-btn pixel-btn flex-shrink-0 px-3.5 py-2 rounded-xl font-pixel text-xs sm:text-sm font-bold bg-white text-caramel">
+          🍤 必吃美食榜
+        </button>
+        <button data-main-tab="hotels" onclick="switchMainTab('hotels')" class="main-tab-btn pixel-btn flex-shrink-0 px-3.5 py-2 rounded-xl font-pixel text-xs sm:text-sm font-bold bg-white text-caramel">
+          🏨 飯店＆緊急卡
+        </button>
+        <button data-main-tab="finance" onclick="switchMainTab('finance')" class="main-tab-btn pixel-btn flex-shrink-0 px-3.5 py-2 rounded-xl font-pixel text-xs sm:text-sm font-bold bg-white text-caramel">
+          💴 匯率＆記帳
+        </button>
+        <button data-main-tab="checklist" onclick="switchMainTab('checklist')" class="main-tab-btn pixel-btn flex-shrink-0 px-3.5 py-2 rounded-xl font-pixel text-xs sm:text-sm font-bold bg-white text-caramel">
+          🎒 行前＆應援清單
+        </button>
+      </div>
+    </nav>
+
+    <!-- Main Dynamic Content Container -->
+    <div id="content-area" class="space-y-6">
+      <!-- Populated by JavaScript -->
+    </div>
+
+  </main>
+
+  <!-- Large Display Modal for Showing Japanese Phrases to Staff / Drivers -->
+  <div id="phrase-modal" class="fixed inset-0 z-50 hidden bg-caramel/75 backdrop-blur-xs flex items-center justify-center p-4" onclick="closePhraseModal()">
+    <div class="pixel-card bg-cream rounded-3xl p-6 max-w-md w-full text-center space-y-4 pop-in" onclick="event.stopPropagation()">
+      <div class="inline-block bg-tangerine text-white font-pixel text-xs px-3 py-1 rounded-full border-2 border-caramel">
+        🗣️ 出示給店員 / 司機看
+      </div>
+      <p id="modal-jp-text" class="text-2xl sm:text-3xl font-black text-caramel leading-snug py-3 bg-white rounded-2xl border-2 border-caramel px-3">
+        荷物を預かっていただけますか？
+      </p>
+      <p id="modal-tw-text" class="text-base font-bold text-tangerineDark">
+        請問可以幫我寄放行李嗎？
+      </p>
+      <div class="flex gap-2 pt-2">
+        <button onclick="copyModalPhrase()" class="flex-1 pixel-btn bg-vipGold text-vipBlack font-pixel font-bold py-2.5 rounded-xl text-sm">
+          📋 複製日文
+        </button>
+        <button onclick="closePhraseModal()" class="flex-1 pixel-btn bg-caramel text-cream font-pixel font-bold py-2.5 rounded-xl text-sm">
+          關閉視窗
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive Sticker Cropper Modal (Makes cropping a single sticker from the 20-sticker sheet super easy!) -->
+  <div id="cropper-modal" class="fixed inset-0 z-50 hidden bg-caramel/80 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="pixel-card bg-cream rounded-3xl p-5 max-w-md w-full space-y-4 pop-in">
+      <div class="flex items-center justify-between">
+        <span class="bg-tangerine text-white font-pixel text-xs px-3 py-1 rounded-full border-2 border-caramel">
+          ✂️ 橘七貼圖裁切調整
+        </span>
+        <button onclick="closeCropperModal()" class="text-caramel font-black text-lg px-2">✕</button>
+      </div>
+
+      <p class="text-xs font-bold text-caramelLight leading-relaxed">
+        拖曳圖片移動位置、拉動下方滑桿放大縮小，把你想放進這個格子的「橘七」對準框框中央！
+      </p>
+
+      <!-- Square Crop Viewport -->
+      <div class="relative mx-auto w-60 h-60 rounded-2xl bg-white border-3 border-caramel shadow-[3px_3px_0px_#3D2C2E] overflow-hidden touch-none select-none cursor-move" id="crop-viewport">
+        <canvas id="crop-canvas" width="320" height="320" class="w-full h-full block"></canvas>
+      </div>
+
+      <!-- Zoom & Quick Reset Controls -->
+      <div class="space-y-2 bg-white p-3 rounded-2xl border-2 border-caramel">
+        <div class="flex items-center justify-between text-xs font-bold text-caramel">
+          <span>🔍 縮放大小（可從多宮格貼圖放大裁單張）</span>
+          <span id="crop-zoom-label" class="font-pixel text-tangerineDark">1.0x</span>
+        </div>
+        <input
+          id="crop-zoom-slider"
+          type="range"
+          min="0.5"
+          max="4.5"
+          step="0.05"
+          value="1"
+          oninput="updateCropZoom(this.value)"
+          class="w-full accent-[#FF8C42] cursor-pointer"
+        />
+      </div>
+
+      <div class="flex gap-2">
+        <button onclick="closeCropperModal()" class="flex-1 pixel-btn bg-white text-caramel font-pixel font-bold py-2.5 rounded-xl text-sm">
+          取消
+        </button>
+        <button onclick="confirmCropAndSave()" class="flex-1 pixel-btn bg-tangerine text-white font-pixel font-bold py-2.5 rounded-xl text-sm">
+          ✅ 確認放入橘七！
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Box -->
+  <div id="toast-box" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transition-all duration-300 transform translate-y-2">
+    <div class="bg-caramel text-cream font-pixel text-xs sm:text-sm px-4 py-2.5 rounded-2xl border-2 border-vipGold shadow-xl flex items-center gap-2 whitespace-nowrap">
+      <span>🐾</span>
+      <span id="toast-msg">已更新進度！</span>
+    </div>
+  </div>
+
+  <!-- Share & Host Guide Modal for iOS / LINE Users -->
+  <div id="share-guide-modal" class="fixed inset-0 z-50 hidden bg-caramel/80 backdrop-blur-xs flex items-center justify-center p-4" onclick="closeShareGuideModal()">
+    <div class="pixel-card bg-cream rounded-3xl p-5 max-w-md w-full space-y-3.5 pop-in" onclick="event.stopPropagation()">
+      <div class="flex items-center justify-between">
+        <span class="bg-vipGold text-vipBlack font-pixel text-xs font-bold px-3 py-1 rounded-full border-2 border-caramel">
+          📤 分享到 LINE 群組秘笈
+        </span>
+        <button onclick="closeShareGuideModal()" class="text-caramel font-black text-lg px-2">✕</button>
+      </div>
+
+      <div class="bg-white border-2 border-caramel rounded-2xl p-3.5 space-y-2 text-xs text-caramel leading-relaxed">
+        <p class="font-bold text-tangerineDark">⚠️ 為什麼直接傳 HTML 檔給 iPhone / LINE 打不開？</p>
+        <p>因為 iOS 與 LINE 預覽器會鎖住本機網頁按鈕。用以下<strong>永久免費</strong>方式 1 分鐘變成網址，貼到 LINE 群組大家就能直接點開互動：</p>
+        <ol class="list-decimal pl-4 space-y-1.5 font-bold">
+          <li><strong>方法 A（Netlify Drop 永久免費）：</strong>先點下方下載檔案並改名為 <code class="bg-creamDark px-1 rounded">index.html</code>，登入 <a href="https://app.netlify.com/drop" target="_blank" rel="noopener noreferrer" class="underline text-tangerineDark">app.netlify.com/drop</a> 上傳資料夾即可。</li>
+          <li><strong>方法 B（GitHub Pages 手機純貼上）：</strong>點下方「📋 複製完整網頁原始碼」，到免費 <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="underline text-tangerineDark">GitHub</a> 建立公開專案並新增 <code class="bg-creamDark px-1 rounded">index.html</code> 貼上，於 Settings ➔ Pages 開啟網址即可！</li>
+        </ol>
+      </div>
+
+      <div class="space-y-2">
+        <button onclick="triggerNativeOrDownloadHtml()" class="w-full pixel-btn bg-tangerine text-white font-pixel font-bold py-2.5 rounded-xl text-sm">
+          💾 下載 / 喚起 iPhone 分享面板存檔
+        </button>
+        <button onclick="copyShareableHtmlSource()" class="w-full pixel-btn bg-vipGold text-vipBlack font-pixel font-bold py-2.5 rounded-xl text-sm">
+          📋 複製完整網頁原始碼（備用）
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Embedded Shareable State Payload (Populated automatically when exporting standalone HTML) -->
+  <script id="embedded-juqi-payload" type="application/json">{}</script>
+
+  <script>
+    // =========================================================================
+    // 1. REAL JU-QI STICKER UPLOAD, MULTI-STICKER CROPPER & EMBEDDED EXPORT
+    //    - Removed the crude hand-coded SVG cat completely!
+    //    - Displays clean, inviting die-cut sticker upload frames with contextual
+    //      labels so the user can drop in their actual Ju-Qi stickers/photos
+    //      (including cropping individual stickers from the 20-sticker sheet).
+    //    - One-click "匯出分享版網頁" bakes all uploaded images & progress into
+    //      a standalone .html file ready to send via LINE/AirDrop or host online.
+    // =========================================================================
+    const SLOT_META = {
+      vip: { icon: '👑', badge: 'VIP皇冠海', prompt: '點此放入橘七貼圖', sub: '支援整張貼圖集裁切' },
+      travel: { icon: '✈️', badge: '出發名古屋', prompt: '放「快上車」橘七', sub: '點擊選相簿圖片' },
+      food: { icon: '🍤', badge: '真香吃貨', prompt: '放「真香」橘七', sub: '點擊選相簿圖片' },
+      sightseeing: { icon: '🏯', badge: '到此一遊', prompt: '放「哈囉」橘七', sub: '點擊選相簿圖片' },
+      shopping: { icon: '🛍️', badge: '買爆伴手禮', prompt: '放「我就爛」橘七', sub: '點擊選相簿圖片' }
+    };
+
+    // Load embedded payload first (if opened from an exported shareable HTML file), then merge localStorage
+    let embeddedPayload = {};
+    try {
+      const payloadEl = document.getElementById('embedded-juqi-payload');
+      if (payloadEl && payloadEl.textContent.trim()) {
+        embeddedPayload = JSON.parse(payloadEl.textContent.trim());
+      }
+    } catch (e) {
+      embeddedPayload = {};
+    }
+
+    let customCatImages = Object.assign(
+      {},
+      embeddedPayload.images || {},
+      JSON.parse(localStorage.getItem('juqi_custom_images_v4') || '{}')
+    );
+
+    let pendingUploadSlot = 'vip';
+    let currentMoodKey = 'vip';
+
+    function renderAvatarContent(slotKey) {
+      const meta = SLOT_META[slotKey] || SLOT_META.vip;
+      if (customCatImages[slotKey]) {
+        return `
+          <div class="relative w-full h-full flex items-center justify-center">
+            <img src="${customCatImages[slotKey]}" alt="橘七專屬貼圖 - ${meta.badge}" class="w-full h-full object-contain rounded-xl" />
+          </div>
+        `;
+      }
+
+      // Clean die-cut sticker placeholder inviting user's authentic Ju-Qi photo/sticker
+      return `
+        <div class="w-full h-full rounded-xl border-2 border-dashed border-tangerine bg-white/90 flex flex-col items-center justify-center p-1.5 text-center hover:bg-[#FFF5E4] transition-colors">
+          <div class="text-2xl sm:text-3xl leading-none mb-1">${meta.icon}</div>
+          <div class="font-pixel text-[11px] font-bold text-caramel leading-tight">${meta.prompt}</div>
+          <div class="text-[9px] font-bold text-tangerineDark mt-0.5 leading-tight">${meta.sub}</div>
+        </div>
+      `;
+    }
+
+    function triggerUploadForSlot(slotKey) {
+      pendingUploadSlot = slotKey;
+      document.getElementById('juqi-file-input').click();
+    }
+
+    // Interactive Cropper State
+    let cropImgObj = null;
+    let cropScale = 1;
+    let cropOffsetX = 0;
+    let cropOffsetY = 0;
+    let isDraggingCrop = false;
+    let dragStartX = 0;
+    let dragStartY = 0;
+
+    function handleCustomImageUpload(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        const img = new Image();
+        img.onload = function() {
+          cropImgObj = img;
+          // Fit image initially inside 320x320 canvas
+          const canvasSize = 320;
+          const fitScale = Math.min(canvasSize / img.width, canvasSize / img.height);
+          cropScale = fitScale;
+          cropOffsetX = (canvasSize - img.width * cropScale) / 2;
+          cropOffsetY = (canvasSize - img.height * cropScale) / 2;
+
+          const slider = document.getElementById('crop-zoom-slider');
+          slider.min = (fitScale * 0.6).toFixed(2);
+          slider.max = (fitScale * 5.0).toFixed(2);
+          slider.step = (fitScale * 0.05).toFixed(3);
+          slider.value = cropScale;
+          document.getElementById('crop-zoom-label').textContent = '1.0x';
+
+          document.getElementById('cropper-modal').classList.remove('hidden');
+          drawCropCanvas();
+        };
+        img.src = e.target.result;
+      };
+      reader.readAsDataURL(file);
+      event.target.value = '';
+    }
+
+    function drawCropCanvas() {
+      if (!cropImgObj) return;
+      const canvas = document.getElementById('crop-canvas');
+      const ctx = canvas.getContext('2d');
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+      // Subtle checkerboard background so white sticker borders stand out
+      ctx.fillStyle = '#FFFDF9';
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+      ctx.drawImage(
+        cropImgObj,
+        cropOffsetX,
+        cropOffsetY,
+        cropImgObj.width * cropScale,
+        cropImgObj.height * cropScale
+      );
+    }
+
+    function updateCropZoom(newVal) {
+      if (!cropImgObj) return;
+      const canvasSize = 320;
+      const fitScale = Math.min(canvasSize / cropImgObj.width, canvasSize / cropImgObj.height);
+      const nextScale = parseFloat(newVal);
+
+      // Zoom around center of canvas
+      const centerX = canvasSize / 2;
+      const centerY = canvasSize / 2;
+      const ratio = nextScale / cropScale;
+      cropOffsetX = centerX - (centerX - cropOffsetX) * ratio;
+      cropOffsetY = centerY - (centerY - cropOffsetY) * ratio;
+      cropScale = nextScale;
+
+      const mult = (cropScale / fitScale).toFixed(1);
+      document.getElementById('crop-zoom-label').textContent = `${mult}x`;
+      drawCropCanvas();
+    }
+
+    function closeCropperModal() {
+      document.getElementById('cropper-modal').classList.add('hidden');
+      cropImgObj = null;
+    }
+
+    function confirmCropAndSave() {
+      const canvas = document.getElementById('crop-canvas');
+      // Export crisp sticker PNG/JPEG with white background preserved cleanly
+      const croppedDataUrl = canvas.toDataURL('image/png');
+
+      try {
+        customCatImages[pendingUploadSlot] = croppedDataUrl;
+        // If this is the user's first uploaded sticker, also pre-fill empty slots so Ju-Qi appears everywhere immediately!
+        Object.keys(SLOT_META).forEach(k => {
+          if (!customCatImages[k]) {
+            customCatImages[k] = croppedDataUrl;
+          }
+        });
+        localStorage.setItem('juqi_custom_images_v4', JSON.stringify(customCatImages));
+        closeCropperModal();
+        updateHeroAvatar();
+        renderContent();
+        showToast('已放入橘七貼圖！按右上「💾 匯出分享」可存檔傳給朋友');
+      } catch (err) {
+        showToast('儲存空間已滿，請試著匯出分享版網頁備份！');
+      }
+    }
+
+    // Bind Mouse & Touch Drag Events for Crop Viewport
+    function initCropperInteractions() {
+      const viewport = document.getElementById('crop-viewport');
+      if (!viewport) return;
+
+      const getClientPos = (e) => {
+        if (e.touches && e.touches.length > 0) {
+          return { x: e.touches[0].clientX, y: e.touches[0].clientY };
+        }
+        return { x: e.clientX, y: e.clientY };
+      };
+
+      const startDrag = (e) => {
+        isDraggingCrop = true;
+        const pos = getClientPos(e);
+        dragStartX = pos.x;
+        dragStartY = pos.y;
+      };
+
+      const moveDrag = (e) => {
+        if (!isDraggingCrop) return;
+        e.preventDefault();
+        const pos = getClientPos(e);
+        const scaleFactor = 320 / viewport.clientWidth;
+        cropOffsetX += (pos.x - dragStartX) * scaleFactor;
+        cropOffsetY += (pos.y - dragStartY) * scaleFactor;
+        dragStartX = pos.x;
+        dragStartY = pos.y;
+        drawCropCanvas();
+      };
+
+      const endDrag = () => {
+        isDraggingCrop = false;
+      };
+
+      viewport.addEventListener('mousedown', startDrag);
+      window.addEventListener('mousemove', moveDrag);
+      window.addEventListener('mouseup', endDrag);
+
+      viewport.addEventListener('touchstart', startDrag, { passive: false });
+      viewport.addEventListener('touchmove', moveDrag, { passive: false });
+      viewport.addEventListener('touchend', endDrag);
+    }
+
+    // One-Click Self-Contained HTML Exporter (Bakes uploaded Ju-Qi stickers & progress into downloadable .html)
+    function buildShareableHtmlString() {
+      const payload = {
+        images: customCatImages,
+        completedStops: completedStops,
+        checkedPrep: checkedPrep,
+        exchangeRate: exchangeRate,
+        expensesList: expensesList
+      };
+      const payloadJson = JSON.stringify(payload).replace(/<\/script>/gi, '<\\/script>');
+
+      const docClone = document.documentElement.cloneNode(true);
+      const payloadScript = docClone.querySelector('#embedded-juqi-payload');
+      if (payloadScript) {
+        payloadScript.textContent = payloadJson;
+      }
+      ['#cropper-modal', '#phrase-modal', '#share-guide-modal'].forEach(sel => {
+        const el = docClone.querySelector(sel);
+        if (el) el.classList.add('hidden');
+      });
+
+      return '<!DOCTYPE html>\n' + docClone.outerHTML;
+    }
+
+    function exportShareableHtml() {
+      document.getElementById('share-guide-modal').classList.remove('hidden');
+    }
+
+    function closeShareGuideModal() {
+      document.getElementById('share-guide-modal').classList.add('hidden');
+    }
+
+    async function triggerNativeOrDownloadHtml() {
+      try {
+        const fullHtml = buildShareableHtmlString();
+        const fileName = 'nagoya-juqi-trip.html';
+        const blob = new Blob([fullHtml], { type: 'text/html;charset=utf-8' });
+
+        // Try iOS / Mobile native share sheet with File first
+        if (navigator.canShare && navigator.share) {
+          const file = new File([blob], fileName, { type: 'text/html' });
+          if (navigator.canShare({ files: [file] })) {
+            await navigator.share({
+              files: [file],
+              title: '橘七名古屋5天4夜行程表',
+              text: '上傳到 tiiny.host 即可產生 LINE 群組連結！'
+            });
+            showToast('✅ 已開啟系統分享面板！');
+            return;
+          }
+        }
+
+        // Fallback to standard browser download
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = fileName;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        setTimeout(() => URL.revokeObjectURL(url), 2000);
+        showToast('💾 已下載 nagoya-juqi-trip.html！上傳至 tiiny.host 即可分享到 LINE');
+      } catch (err) {
+        if (err && err.name !== 'AbortError') {
+          showToast('請改用下方「📋 複製完整網頁原始碼」按鈕！');
+        }
+      }
+    }
+
+    function copyShareableHtmlSource() {
+      try {
+        const fullHtml = buildShareableHtmlString();
+        copyTextToClipboard(fullHtml, '📋 已複製含橘七照片的完整網頁程式碼！');
+      } catch (err) {
+        showToast('複製失敗，請再試一次！');
+      }
+    }
+
+    // =========================================================================
+    // 2. DAILY FORTUNE DRAWER (橘七今日運勢籤)
+    // =========================================================================
+    const FORTUNE_CARDS = [
+      {
+        mood: 'vip',
+        level: '✨ 超大吉・皇冠神席運',
+        tag: '#BIGBANG應援滿格',
+        text: '「皇冠手燈電量滿格！Day 2 巨蛋、Day 3 二刷巨蛋，歐巴們一定會往你這區看過來，嗓子先開嗓喵！」'
+      },
+      {
+        mood: 'food',
+        level: '🍤 大吉・吃貨免排隊運',
+        tag: '#名古屋真香警告',
+        text: '「今日食運爆棚！炭燒鰻富士、Katuretu MATUMURA 炸豬排跟飛驒牛壽司通通順利入座，多吃兩碗也不會胖喵！」'
+      },
+      {
+        mood: 'shopping',
+        level: '🛍️ 大吉・限定完售搶購運',
+        tag: '#艾許奶油＆周邊必中',
+        text: '「別人恐懼我貪婪！去巨蛋買周邊、衝高島屋搶艾許奶油 Échiré 限定藍罐餅乾，架上剛好留最後一盒給你喵！」'
+      },
+      {
+        mood: 'sightseeing',
+        level: '🚐 上上吉・包車VIP貴賓運',
+        tag: '#飛驒高山晴空萬里',
+        text: '「Day 4 包車一日遊超爽der！免扛行李、免趕JR班車，在車上舒舒服服補眠，睜開眼就到飛驒老街吃和牛喵！」'
+      },
+      {
+        mood: 'travel',
+        level: '🐾 吉・一路順風吉祥運',
+        tag: '#常滑招財貓保佑',
+        text: '「常滑招財貓通的巨大招財貓跟本喵一起保佑你！搭車轉乘零失誤、退稅排隊超順暢，戰利品通通塞得進行李箱喵！」'
+      },
+      {
+        mood: 'food',
+        level: '🍓 貼心提醒・海關守護運',
+        tag: '#弁才天水果大福',
+        text: '「Day 5 機場的覺王山水果大福用棉線切開超療癒，但新鮮水果不能帶回台灣，登機前一定要在機場吃光光喔喵！」'
+      }
+    ];
+
+    let lastFortuneIdx = 0;
+
+    function updateHeroAvatar() {
+      const box = document.getElementById('hero-avatar-box');
+      if (box) {
+        box.innerHTML = renderAvatarContent(currentMoodKey);
+      }
+      document.querySelectorAll('.mood-btn').forEach(btn => {
+        const key = btn.id.replace('mood-btn-', '');
+        if (key === currentMoodKey) {
+          btn.className = key === 'vip'
+            ? 'mood-btn px-2.5 py-1 rounded-xl bg-vipBlack text-vipGold border-2 border-caramel font-pixel text-xs shadow-[2px_2px_0px_#3D2C2E] scale-105 transition-transform'
+            : 'mood-btn px-2.5 py-1 rounded-xl bg-tangerine text-white border-2 border-caramel font-pixel text-xs shadow-[2px_2px_0px_#3D2C2E] scale-105 transition-transform';
+        } else {
+          btn.className = 'mood-btn px-2.5 py-1 rounded-xl bg-white text-caramel border-2 border-caramel font-pixel text-xs shadow-[2px_2px_0px_#3D2C2E] hover:bg-creamDark transition-colors';
+        }
+      });
+    }
+
+    function setHeroMood(moodKey) {
+      currentMoodKey = moodKey;
+      updateHeroAvatar();
+      const matched = FORTUNE_CARDS.find(f => f.mood === moodKey);
+      if (matched) {
+        document.getElementById('fortune-level').textContent = matched.level;
+        document.getElementById('fortune-tag').textContent = matched.tag;
+        document.getElementById('quote-text').textContent = matched.text;
+      }
+    }
+
+    function drawDailyFortune() {
+      let nextIdx = Math.floor(Math.random() * FORTUNE_CARDS.length);
+      if (nextIdx === lastFortuneIdx) {
+        nextIdx = (nextIdx + 1) % FORTUNE_CARDS.length;
+      }
+      lastFortuneIdx = nextIdx;
+      const card = FORTUNE_CARDS[nextIdx];
+      currentMoodKey = card.mood;
+      updateHeroAvatar();
+
+      document.getElementById('fortune-level').textContent = card.level;
+      document.getElementById('fortune-tag').textContent = card.tag;
+      document.getElementById('quote-text').textContent = card.text;
+
+      const bubbleEl = document.getElementById('speech-bubble');
+      bubbleEl.classList.remove('pop-in');
+      void bubbleEl.offsetWidth;
+      bubbleEl.classList.add('pop-in');
+      showToast('🔮 抽出一張橘七今日運勢籤！');
+    }
+
+    // =========================================================================
+    // 3. COMPLETE 5-DAY NAGOYA ITINERARY DATA
+    // =========================================================================
+    const ITINERARY_DATA = [
+      {
+        id: 'day1',
+        dayLabel: 'Day 1',
+        date: '12/04 星期五',
+        title: '抵達名古屋＆招財貓散步',
+        themeColor: 'bg-[#FF8C42]',
+        mood: 'travel',
+        catBannerQuote: '出發名古屋喵！第一站先在機場吃炸蝦飯糰，再去常滑找招財貓兄弟！',
+        stops: [
+          {
+            id: 'd1-1',
+            time: '05:45',
+            custom: true,
+            name: 'TPE・臺灣桃園國際機場',
+            category: 'transport',
+            note: '提早2.5小時報到、檢查護照與 Visit Japan Web (VJW)。'
+          },
+          {
+            id: 'd1-2',
+            time: '12:25',
+            custom: true,
+            name: 'NGO・中部國際機場',
+            category: 'transport',
+            note: '入境領行李、準備搭名鐵出發。'
+          },
+          {
+            id: 'd1-3',
+            time: '13:28',
+            custom: false,
+            name: '天婦羅炸蝦飯糰緋毬',
+            category: 'food',
+            note: '中部機場必吃！橘七流口水推薦現炸天むす。'
+          },
+          {
+            id: 'd1-4',
+            time: '13:56',
+            custom: false,
+            name: '常滑招財貓通（寄放行李在站長室）',
+            category: 'sightseeing',
+            note: '先去站長室寄放行李，輕鬆拍巨大招財貓「とこにゃん」。'
+          },
+          {
+            id: 'd1-5',
+            time: '16:15',
+            custom: false,
+            name: '名古屋車站',
+            category: 'transport',
+            note: '領行李搭名鐵進市區，轉乘地鐵東山線至伏見站。'
+          },
+          {
+            id: 'd1-6',
+            time: '16:28',
+            custom: false,
+            name: '名古屋伏見安住睦世酒店',
+            category: 'hotel',
+            note: 'Check-in 放行李、稍微整裝。'
+          },
+          {
+            id: 'd1-7',
+            time: '17:03',
+            custom: false,
+            name: 'Fumi屋 錦店',
+            category: 'food',
+            note: '名古屋居酒屋先墊墊胃。'
+          },
+          {
+            id: 'd1-8',
+            time: '17:39',
+            custom: false,
+            name: '中部電力未來塔',
+            category: 'sightseeing',
+            note: '傍晚點燈超好拍。'
+          },
+          {
+            id: 'd1-9',
+            time: '18:29',
+            custom: false,
+            name: '綠洲21',
+            category: 'sightseeing',
+            note: '水之宇宙飛船夜景打卡。'
+          },
+          {
+            id: 'd1-10',
+            time: '19:00',
+            custom: true,
+            name: '和牛Tanji 燒肉吃到飽 名古屋榮錦店',
+            category: 'food',
+            note: '已自訂！和牛吃好吃滿，補充明後天看演唱會的體力。'
+          },
+          {
+            id: 'd1-11',
+            time: '20:39',
+            custom: false,
+            name: '中日大樓 屋頂廣場',
+            category: 'sightseeing',
+            note: '免費高空夜景散步消化。'
+          },
+          {
+            id: 'd1-12',
+            time: '21:16',
+            custom: false,
+            name: '名古屋伏見安住睦世酒店',
+            category: 'hotel',
+            note: '回飯店泡澡休息，養精蓄銳準備明天見歐巴！'
+          }
+        ]
+      },
+      {
+        id: 'day2',
+        dayLabel: 'Day 2',
+        date: '12/05 星期六',
+        title: '鰻魚飯＆👑 BIGBANG巨蛋Day1＆蕎麥居酒屋',
+        themeColor: 'bg-[#1A1A1D]',
+        isVipDay: true,
+        mood: 'vip',
+        catBannerQuote: '👑 BIGBANG 參戰 Day 1！吃完鰻魚飯三吃就衝巨蛋，散場再去蕎麥居酒屋慶功！',
+        stops: [
+          {
+            id: 'd2-1',
+            time: '09:00',
+            custom: true,
+            name: '名古屋伏見安住睦世酒店',
+            category: 'hotel',
+            note: '起床整裝、檢查VIP應援裝備（門票、護照、皇冠手燈）。'
+          },
+          {
+            id: 'd2-2',
+            time: '09:08',
+            custom: false,
+            name: 'Konparu 榮西店',
+            category: 'food',
+            note: '名古屋老字號喫茶店！必點炸蝦三明治早餐。'
+          },
+          {
+            id: 'd2-3',
+            time: '10:12',
+            custom: false,
+            name: 'HAERA',
+            category: 'sightseeing',
+            note: '榮商圈新地標逛逛，順便提前抽樓上鰻富士號碼牌。'
+          },
+          {
+            id: 'd2-4',
+            time: '11:14',
+            custom: false,
+            name: '炭燒 鰻富士 榮 HAERA店',
+            category: 'food',
+            note: '超人氣炭燒鰻魚飯三吃！建議提前抽號碼牌。'
+          },
+          {
+            id: 'd2-5',
+            time: '12:25',
+            custom: false,
+            name: '名古屋PARCO',
+            category: 'shopping',
+            note: '逛街消食、補貨應援小物。'
+          },
+          {
+            id: 'd2-6',
+            time: '13:50',
+            custom: false,
+            isVip: true,
+            name: '👑 名古屋巨蛋 — BIGBANG 演唱會 Day 1',
+            category: 'vip',
+            note: 'Vantelin Dome Nagoya 皇冠海集結！買周邊、拍應援打卡照，盡情享受舞台！',
+            catTip: '皇冠手燈電量滿格！準備沉浸在歐巴們的舞台吧喵！'
+          },
+          {
+            id: 'd2-7',
+            time: '19:49',
+            custom: false,
+            name: '蕎麥前 粋玄 ～蕎麥與日本酒居酒屋～',
+            category: 'food',
+            note: '演唱會結束後超棒的慶功宵夜！手打蕎麥麵配日本酒回味安可。'
+          }
+        ]
+      },
+      {
+        id: 'day3',
+        dayLabel: 'Day 3',
+        date: '12/06 星期日',
+        title: '換飯店＆炸豬排＆👑 BIGBANG巨蛋Day2',
+        themeColor: 'bg-[#1A1A1D]',
+        isVipDay: true,
+        mood: 'vip',
+        catBannerQuote: '👑 BIGBANG 二刷 Day 2！中午吃熟成炸豬排＋HARBS，下午繼續嗨翻巨蛋！',
+        stops: [
+          {
+            id: 'd3-1',
+            time: '08:00',
+            custom: true,
+            name: '名古屋伏見安住睦世酒店',
+            category: 'hotel',
+            note: '退房整理行李，準備移動到名古屋站旁新飯店。'
+          },
+          {
+            id: 'd3-2',
+            time: '08:14',
+            custom: false,
+            name: '天然酵母吐司專門店 Tsubame Pan & Milk',
+            category: 'food',
+            note: '超療癒爆漿歐姆蛋吐司早餐。'
+          },
+          {
+            id: 'd3-3',
+            time: '09:27',
+            custom: false,
+            name: '坎帕納名古屋Vessel飯店',
+            category: 'hotel',
+            note: '先去新飯店寄放行李，這間有大浴場超讚！'
+          },
+          {
+            id: 'd3-4',
+            time: '10:03',
+            custom: false,
+            name: '高島屋 Gate Tower Mall',
+            category: 'shopping',
+            note: '名古屋車站共構百貨開逛。'
+          },
+          {
+            id: 'd3-5',
+            time: '12:07',
+            custom: false,
+            name: 'Katuretu MATUMURA',
+            category: 'food',
+            note: '低溫熟成炸豬排名店，麵衣酥脆多汁。'
+          },
+          {
+            id: 'd3-6',
+            time: '13:11',
+            custom: false,
+            name: '高島屋 Gate Tower Mall',
+            category: 'shopping',
+            note: '繼續逛街血拼。'
+          },
+          {
+            id: 'd3-7',
+            time: '14:11',
+            custom: false,
+            name: 'HARBS 名古屋高島屋 Gate Tower Mall店',
+            category: 'food',
+            note: '必吃水果千層蛋糕補充能量！'
+          },
+          {
+            id: 'd3-8',
+            time: '15:17',
+            custom: false,
+            name: '坎帕納名古屋Vessel飯店',
+            category: 'hotel',
+            note: '正式 Check-in、進房放戰利品＆整裝。'
+          },
+          {
+            id: 'd3-9',
+            time: '16:18',
+            custom: false,
+            isVip: true,
+            name: '👑 名古屋巨蛋 — BIGBANG 演唱會 Day 2',
+            category: 'vip',
+            note: '二刷名古屋巨蛋！把所有應援口號大聲喊出來，享受皇冠海的感動！',
+            catTip: 'Day 2 繼續嗨翻巨蛋！記得換上新電池，嗓子喊起來喵！'
+          },
+          {
+            id: 'd3-10',
+            time: '20:47',
+            custom: false,
+            name: '尊 榮站店（雞白湯關東煮拉麵、串燒）',
+            category: 'food',
+            note: '演唱會後暖胃雞白湯拉麵與串燒。'
+          }
+        ]
+      },
+      {
+        id: 'day4',
+        dayLabel: 'Day 4',
+        date: '12/07 星期一',
+        title: '🚐 飛驒高山包車一日遊',
+        themeColor: 'bg-[#E07A5F]',
+        isCharterDay: true,
+        mood: 'sightseeing',
+        catBannerQuote: '包車專車直達飛驒高山！中午吃現炙飛驒牛握壽司，晚上回市區吃飛驒牛燒肉！',
+        stops: [
+          {
+            id: 'd4-1',
+            time: '06:45',
+            custom: true,
+            name: '坎帕納名古屋Vessel飯店',
+            category: 'hotel',
+            note: '早起集合！確認隨身保暖衣物與行動電源。'
+          },
+          {
+            id: 'd4-2',
+            time: '08:01',
+            custom: false,
+            name: 'Ministop 名駅椿町店',
+            category: 'charter',
+            note: '包車出發前買咖啡＆車上小零食。'
+          },
+          {
+            id: 'd4-3',
+            time: '11:04',
+            custom: false,
+            name: '飛驒老街（三町古街）',
+            category: 'sightseeing',
+            note: '包車直達！漫步江戶風情老街、吃飛驒牛可樂餅。'
+          },
+          {
+            id: 'd4-4',
+            time: '12:06',
+            custom: false,
+            name: '飛驒 特牛 壽司專賣店',
+            category: 'food',
+            note: '排隊必吃入口即化飛驒牛握壽司！'
+          },
+          {
+            id: 'd4-5',
+            time: '12:24',
+            custom: false,
+            name: '肉之匠家 安川店',
+            category: 'food',
+            note: '繼續大口吃飛驒牛串燒！'
+          },
+          {
+            id: 'd4-6',
+            time: '13:15',
+            custom: false,
+            name: '舩坂酒造店',
+            category: 'shopping',
+            note: '試飲飛驒高山清酒、買地酒伴手禮。'
+          },
+          {
+            id: 'd4-7',
+            time: '14:49',
+            custom: false,
+            name: '城山天守閣展望台',
+            category: 'sightseeing',
+            note: '俯瞰飛驒高山盆地與雪景絕佳視角。'
+          },
+          {
+            id: 'd4-8',
+            time: '18:46',
+            custom: false,
+            name: 'Ministop 名駅椿町店',
+            category: 'charter',
+            note: '包車平安返回名古屋站！感謝司機大哥。'
+          },
+          {
+            id: 'd4-9',
+            time: '19:00',
+            custom: true,
+            name: '飛驒牛燒肉 牛三昧 納屋橋河畔店',
+            category: 'food',
+            note: '已自訂！晚餐繼續頂級飛驒牛燒肉收尾。'
+          },
+          {
+            id: 'd4-10',
+            time: '20:37',
+            custom: false,
+            name: '坎帕納名古屋Vessel飯店',
+            category: 'hotel',
+            note: '回飯店泡大浴場放鬆雙腿。'
+          }
+        ]
+      },
+      {
+        id: 'day5',
+        dayLabel: 'Day 5',
+        date: '12/08 星期二',
+        title: '犬山城＆艾許奶油搶購＆滿載而歸',
+        themeColor: 'bg-[#6BA368]',
+        mood: 'shopping',
+        catBannerQuote: '最後一天衝刺！早上去國寶犬山城，下午搶購艾許奶油跟機場水果大福！',
+        stops: [
+          {
+            id: 'd5-1',
+            time: '07:00',
+            custom: true,
+            name: '坎帕納名古屋Vessel飯店',
+            category: 'hotel',
+            note: '起床打包行李、檢查護照與戰利品。'
+          },
+          {
+            id: 'd5-2',
+            time: '08:11',
+            custom: false,
+            name: 'Konparu Sun Road店',
+            category: 'food',
+            note: '再訪經典炸蝦三明治與冰咖啡。'
+          },
+          {
+            id: 'd5-3',
+            time: '08:43',
+            custom: false,
+            name: '名鐵名古屋站',
+            category: 'transport',
+            note: '搭乘名鐵犬山線前往犬山。'
+          },
+          {
+            id: 'd5-4',
+            time: '09:29',
+            custom: false,
+            name: '犬山城',
+            category: 'sightseeing',
+            note: '國寶五城之一！登頂天守閣遠眺木曾川。'
+          },
+          {
+            id: 'd5-5',
+            time: '11:34',
+            custom: false,
+            name: 'Unakyu',
+            category: 'food',
+            note: '犬山老街享用美味鰻魚料理。'
+          },
+          {
+            id: 'd5-6',
+            time: '13:17',
+            custom: false,
+            name: '名鐵名古屋站',
+            category: 'transport',
+            note: '返回名古屋車站最後衝刺。'
+          },
+          {
+            id: 'd5-7',
+            time: '13:22',
+            custom: false,
+            name: '艾許奶油 Échiré Nagoya',
+            category: 'shopping',
+            note: '高島屋必搶！費南雪、瑪德蓮與奶油餅乾禮盒。'
+          },
+          {
+            id: 'd5-8',
+            time: '13:40',
+            custom: false,
+            name: '高島屋 Gate Tower Mall',
+            category: 'shopping',
+            note: '最後補齊藥妝與伴手禮。'
+          },
+          {
+            id: 'd5-9',
+            time: '15:40',
+            custom: false,
+            name: 'HARBS 名古屋高島屋 Gate Tower Mall店',
+            category: 'food',
+            note: '回國前再吃一塊水果千層才甘願！'
+          },
+          {
+            id: 'd5-10',
+            time: '16:16',
+            custom: false,
+            name: '坎帕納名古屋Vessel飯店',
+            category: 'hotel',
+            note: '回飯店領取寄放的行李，準備前往機場。'
+          },
+          {
+            id: 'd5-11',
+            time: '17:14',
+            custom: false,
+            name: '中部國際機場',
+            category: 'transport',
+            note: '抵達機場辦理登機、免稅店最後巡禮。'
+          },
+          {
+            id: 'd5-12',
+            time: '17:16',
+            custom: false,
+            name: '覺王山水果大福 弁才天 中部國際機場店',
+            category: 'food',
+            note: '棉線切開超療癒的斷面水果大福！',
+            catTip: '新鮮水果大福不能帶回台灣，務必在機場登機前享用完畢喵！'
+          },
+          {
+            id: 'd5-13',
+            time: '18:17',
+            custom: false,
+            name: '半蔵製麵',
+            category: 'food',
+            note: '登機前吃碗熱騰騰烏龍麵暖胃。'
+          },
+          {
+            id: 'd5-14',
+            time: '19:50',
+            custom: true,
+            name: 'NGO・中部國際機場',
+            category: 'transport',
+            note: '起飛返台，帶著滿滿回憶與戰利品回家！'
+          },
+          {
+            id: 'd5-15',
+            time: '01:30',
+            custom: true,
+            name: 'TPE・臺灣桃園國際機場',
+            category: 'transport',
+            note: '平安抵達台灣！橘七在家等你喔喵～'
+          }
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // 4. HOTEL & SOS EMERGENCY DATA + JAPANESE PHRASES
+    // =========================================================================
+    const HOTELS_DATA = [
+      {
+        stayDates: 'Day 1–2 (12/04 – 12/06 ‧ 2晚)',
+        nameTw: '名古屋伏見安住睦世酒店',
+        nameJp: 'ホテルオリエンタルエクスプレス名古屋栄',
+        nameEn: 'Hotel Oriental Express Nagoya Sakae',
+        addressJp: '〒460-0008 愛知県名古屋市中区栄3-2-23',
+        addressEn: '3-2-23 Sakae, Naka-ku, Nagoya, Aichi 460-0008',
+        phone: '+81-52-265-7200',
+        note: '靠近地鐵伏見站與榮商圈，去中日大樓、未來塔、綠洲21跟鰻富士都很近！',
+        mapQuery: 'ホテルオリエンタルエクスプレス名古屋栄 愛知県名古屋市中区栄3-2-23'
+      },
+      {
+        stayDates: 'Day 3–4 (12/06 – 12/08 ‧ 2晚)',
+        nameTw: '坎帕納名古屋Vessel飯店',
+        nameJp: 'ベッセルホテルカンパーナ名古屋',
+        nameEn: 'Vessel Hotel Campana Nagoya',
+        addressJp: '〒450-0002 愛知県名古屋市中村区名駅2-30-7',
+        addressEn: '2-30-7 Meieki, Nakamura-ku, Nagoya, Aichi 450-0002',
+        phone: '+81-52-569-0011',
+        note: '名古屋站櫻通口步行約9分鐘，館內設有大浴場＆桑拿，逛街看演唱會回來泡湯超舒服！',
+        mapQuery: 'ベッセルホテルカンパーナ名古屋 愛知県名古屋市中村区名駅2-30-7'
+      }
+    ];
+
+    const JAPANESE_PHRASES = [
+      { tw: '請問可以幫我寄放行李嗎？', jp: '荷物を預かっていただけますか？', tag: '飯店 / 常滑站長室必用' },
+      { tw: '我們有預約（訂位）。', jp: '予約しています。', tag: '燒肉 / 餐廳報到' },
+      { tw: '請問可以辦理免稅嗎？', jp: '免税（めんぜい）できますか？', tag: '高島屋 / PARCO 購物' },
+      { tw: '請問現在排隊大概需要等多久？', jp: '待ち時間はどのくらいですか？', tag: '鰻富士 / 炸豬排排隊' },
+      { tw: '請幫我載到這個地址，謝謝！', jp: 'この住所までお願いします。', tag: '搭計程車 / 包車出示' }
+    ];
+
+    const EMERGENCY_CONTACTS = [
+      { title: '🇯🇵 日本報警專線', number: '110', desc: '遺失護照、財物失竊或緊急治安事件' },
+      { title: '🚑 日本救護車 / 火警', number: '119', desc: '突發身體不適、急診救護需求' },
+      { title: '🇹🇼 駐大阪辦事處（轄區含愛知/岐阜）', number: '+81-6-6227-8623', desc: '急難救助專線：+81-90-8794-4568' },
+      { title: '📞 訪日外國人觀光熱線 (24H中文)', number: '050-3816-2787', desc: '日本政府觀光局支援醫療與災害翻譯' }
+    ];
+
+    // =========================================================================
+    // 5. MUST-EAT FOOD BUCKET LIST (11 SIGNATURE RESTAURANTS)
+    // =========================================================================
+    const FOOD_LIST = [
+      { day: 'Day 1', name: '天婦羅炸蝦飯糰緋毬', tag: '名古屋名物', desc: '中部機場必吃現炸天むす，酥脆炸蝦配鹹香海苔飯糰。', stopId: 'd1-3' },
+      { day: 'Day 1', name: '和牛Tanji 燒肉吃到飽', tag: '豪華燒肉', desc: '榮錦店和牛燒肉放題，大口吃肉補充演唱會體力。', stopId: 'd1-10' },
+      { day: 'Day 2', name: 'Konparu 榮西店', tag: '老字號喫茶', desc: '烤吐司夾現炸三尾大蝦與高麗菜絲，名古屋早餐靈魂！', stopId: 'd2-2' },
+      { day: 'Day 2', name: '炭燒 鰻富士 榮 HAERA店', tag: '米其林餐盤', desc: '超人氣炭燒鰻魚飯三吃！建議提前抽號碼牌。', stopId: 'd2-4' },
+      { day: 'Day 2', name: '蕎麥前 粋玄 ～蕎麥與日本酒居酒屋～', tag: '巨蛋慶功宵夜', desc: '演唱會結束後的蕎麥與日本酒居酒屋，微醺慶祝！', stopId: 'd2-7' },
+      { day: 'Day 3', name: '天然酵母吐司專門店 Tsubame Pan & Milk', tag: '爆漿厚吐司', desc: '超療癒爆漿歐姆蛋起司厚切吐司早餐。', stopId: 'd3-2' },
+      { day: 'Day 3', name: 'Katuretu MATUMURA', tag: '神級炸豬排', desc: '低溫熟成炸豬排名店，麵衣輕盈酥脆多汁。', stopId: 'd3-5' },
+      { day: 'Day 3 & 5', name: 'HARBS 水果千層蛋糕', tag: '必吃甜點', desc: '高島屋 Gate Tower Mall店，滿滿新鮮水果與鮮奶油，排了兩次！', stopId: 'd3-7' },
+      { day: 'Day 4', name: '飛驒 特牛 壽司專賣店', tag: 'A5飛驒牛', desc: '飛驒老街排隊必吃入口即化現炙飛驒牛握壽司！', stopId: 'd4-4' },
+      { day: 'Day 4', name: '飛驒牛燒肉 牛三昧 納屋橋河畔店', tag: '頂級和牛', desc: '晚餐繼續頂級飛驒牛燒肉收尾，河畔夜景超美。', stopId: 'd4-9' },
+      { day: 'Day 5', name: '覺王山水果大福 弁才天 中部國際機場店', tag: '機場必吃甜點', desc: '棉線切開超美剖面！記得登機前在機場吃光光喵！', stopId: 'd5-12' }
+    ];
+
+    // =========================================================================
+    // 6. PACKING & VIP CONCERT PREP CHECKLIST
+    // =========================================================================
+    const DEFAULT_CHECKLIST = [
+      { id: 'chk-vip1', cat: '👑 BIGBANG VIP 演唱會應援裝備', text: 'BIGBANG 演唱會門票 / 電子票券憑證 & 護照（入場核對身分必備！）' },
+      { id: 'chk-vip2', cat: '👑 BIGBANG VIP 演唱會應援裝備', text: '皇冠應援手燈（出發前測試會不會亮！）＋ 全新備用電池' },
+      { id: 'chk-vip3', cat: '👑 BIGBANG VIP 演唱會應援裝備', text: '應援毛巾 / 應援物、望遠鏡、喉糖（連看兩場巨蛋保護嗓子必備！）' },
+      { id: 'chk-1', cat: '重要證件與包車確認', text: '護照（效期6個月以上）& Visit Japan Web QR Code 截圖' },
+      { id: 'chk-2', cat: '重要證件與包車確認', text: 'Day 4 飛驒高山包車司機聯絡資訊、飯店確認信（伏見安住睦世 / 坎帕納Vessel）' },
+      { id: 'chk-3', cat: '重要證件與包車確認', text: '日本 eSIM / 網卡開通設定、ICOCA / Suica 綁定手機加值' },
+      { id: 'chk-4', cat: '12月名古屋＆飛驒高山冬季保暖穿搭', text: '發熱衣、厚羽絨/羊毛大衣（12月名古屋約 4-12°C，Day 4 飛驒高山更低溫！）' },
+      { id: 'chk-5', cat: '12月名古屋＆飛驒高山冬季保暖穿搭', text: '圍巾、毛帽、手套、暖暖包 & 好走的運動鞋（每天走萬步＋巨蛋站整場）' },
+      { id: 'chk-6', cat: '隨身與血拼必備', text: '大容量行動電源、折疊購物袋（巨蛋周邊＆高島屋/PARCO血拼必備）' },
+      { id: 'chk-7', cat: '隨身與血拼必備', text: '腸胃藥/消食片（5天美食太多，橘七叮嚀必帶！）' }
+    ];
+
+    const CATEGORY_META = {
+      vip: { label: '👑 BIGBANG VIP 演唱會', bg: 'bg-[#1A1A1D]', text: 'text-[#F5D061]' },
+      charter: { label: '🚐 包車專車接送', bg: 'bg-[#E0F2FE]', text: 'text-[#0369A1]' },
+      transport: { label: '✈️ 交通/機場', bg: 'bg-[#E3F2FD]', text: 'text-[#1565C0]' },
+      food: { label: '🍜 美食/咖啡', bg: 'bg-[#FFF0E5]', text: 'text-[#D84315]' },
+      sightseeing: { label: '🏯 景點/夜景', bg: 'bg-[#E8F5E9]', text: 'text-[#2E7D32]' },
+      shopping: { label: '🛍️ 購物/伴手禮', bg: 'bg-[#FCE4EC]', text: 'text-[#C2185B]' },
+      hotel: { label: '🏨 住宿', bg: 'bg-[#F3E5F5]', text: 'text-[#6A1B9A]' }
+    };
+
+    // =========================================================================
+    // 7. STATE & STORAGE MANAGEMENT
+    // =========================================================================
+    let completedStops = Object.assign(
+      {},
+      embeddedPayload.completedStops || {},
+      JSON.parse(localStorage.getItem('nagoya_juqi_completed_v3') || '{}')
+    );
+    let checkedPrep = Object.assign(
+      {},
+      embeddedPayload.checkedPrep || {},
+      JSON.parse(localStorage.getItem('nagoya_juqi_prep_v3') || '{}')
+    );
+    let exchangeRate = parseFloat(localStorage.getItem('nagoya_juqi_rate') || embeddedPayload.exchangeRate || '0.215');
+    let expensesList = JSON.parse(localStorage.getItem('nagoya_juqi_expenses') || 'null') || embeddedPayload.expensesList || [];
+
+    let activeMainTab = 'itinerary';
+    let activeDaySubTab = 'all';
+    let currentModalJpText = '';
+
+    function showToast(msg) {
+      const box = document.getElementById('toast-box');
+      const msgEl = document.getElementById('toast-msg');
+      msgEl.textContent = msg;
+      box.classList.remove('opacity-0', 'translate-y-2');
+      box.classList.add('opacity-100', 'translate-y-0');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => {
+        box.classList.remove('opacity-100', 'translate-y-0');
+        box.classList.add('opacity-0', 'translate-y-2');
+      }, 2400);
+    }
+
+    function copyTextToClipboard(text, successMsg) {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.focus();
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        showToast(successMsg || '已複製到剪貼簿！');
+      } catch (err) {
+        showToast('複製失敗，請手動長按選取文字');
+      }
+      document.body.removeChild(textarea);
+    }
+
+    function updateProgressCounter() {
+      let total = 0;
+      let done = 0;
+      ITINERARY_DATA.forEach(day => {
+        day.stops.forEach(s => {
+          total++;
+          if (completedStops[s.id]) done++;
+        });
+      });
+      document.getElementById('total-count').textContent = total;
+      document.getElementById('completed-count').textContent = done;
+    }
+
+    function toggleStopComplete(stopId, stopName) {
+      if (completedStops[stopId]) {
+        delete completedStops[stopId];
+        showToast(`取消打卡：${stopName}`);
+      } else {
+        completedStops[stopId] = true;
+        showToast(`橘七蓋章！完成「${stopName}」`);
+      }
+      localStorage.setItem('nagoya_juqi_completed_v3', JSON.stringify(completedStops));
+      updateProgressCounter();
+      renderContent();
+    }
+
+    function togglePrepItem(itemId) {
+      if (checkedPrep[itemId]) {
+        delete checkedPrep[itemId];
+      } else {
+        checkedPrep[itemId] = true;
+      }
+      localStorage.setItem('nagoya_juqi_prep_v3', JSON.stringify(checkedPrep));
+      renderContent();
+    }
+
+    function getGoogleMapsUrl(placeName) {
+      if (placeName.includes('名古屋巨蛋')) {
+        return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('バンテリンドーム ナゴヤ Vantelin Dome Nagoya');
+      }
+      const cleanName = placeName.replace(/（.*?）/g, '').replace(/\(.*?\)/g, '').replace(/👑/g, '').trim();
+      return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent('名古屋 ' + cleanName)}`;
+    }
+
+    function switchMainTab(tabId) {
+      activeMainTab = tabId;
+      document.querySelectorAll('.main-tab-btn').forEach(btn => {
+        if (btn.dataset.mainTab === tabId) {
+          btn.classList.remove('bg-white', 'text-caramel');
+          btn.classList.add('bg-tangerine', 'text-white');
+        } else {
+          btn.classList.remove('bg-tangerine', 'text-white');
+          btn.classList.add('bg-white', 'text-caramel');
+        }
+      });
+      renderContent();
+    }
+
+    function switchDaySubTab(dayId) {
+      activeDaySubTab = dayId;
+      renderContent();
+    }
+
+    // =========================================================================
+    // 8. RENDERERS FOR ALL 5 TABS
+    // =========================================================================
+    function renderDaySelectorStrip() {
+      const pills = [
+        { id: 'all', label: '🐾 全部5天' },
+        { id: 'day1', label: 'Day 1 12/04' },
+        { id: 'day2', label: 'Day 2 12/05 👑', isVip: true },
+        { id: 'day3', label: 'Day 3 12/06 👑', isVip: true },
+        { id: 'day4', label: 'Day 4 12/07 🚐', isCharter: true },
+        { id: 'day5', label: 'Day 5 12/08' }
+      ];
+
+      return `
+        <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+          ${pills.map(p => {
+            const active = activeDaySubTab === p.id;
+            let styleClass = 'bg-white text-caramel border-caramel';
+            if (active) {
+              if (p.isVip) styleClass = 'bg-vipBlack text-vipGold border-vipGold';
+              else if (p.isCharter) styleClass = 'bg-[#0369A1] text-white border-caramel';
+              else styleClass = 'bg-caramel text-cream border-caramel';
+            }
+            return `
+              <button
+                onclick="switchDaySubTab('${p.id}')"
+                class="flex-shrink-0 px-3 py-1.5 rounded-full border-2 font-pixel text-xs font-bold shadow-[2px_2px_0px_#3D2C2E] transition-all ${styleClass}"
+              >
+                ${p.label}
+              </button>
+            `;
+          }).join('')}
+        </div>
+      `;
+    }
+
+    function renderDayCard(day) {
+      const dayDoneCount = day.stops.filter(s => completedStops[s.id]).length;
+      const dayTotalCount = day.stops.length;
+
+      const charterBannerHtml = day.isCharterDay ? `
+        <div class="mx-4 sm:mx-6 mt-4 bg-[#E0F2FE] border-2.5 border-[#0369A1] rounded-2xl p-3.5 shadow-[3px_3px_0px_#0369A1] flex items-start gap-3">
+          <span class="text-2xl flex-shrink-0">🚐</span>
+          <div class="text-xs sm:text-sm font-bold text-[#0C4A6E] leading-relaxed">
+            本日為<span class="bg-[#0369A1] text-white px-1.5 py-0.5 rounded mx-0.5">包車一日遊</span>專屬行程！免扛行李、免趕JR班車，在車上安心補眠，司機專車直達飛驒高山！
+          </div>
+        </div>
+      ` : '';
+
+      const stopsHtml = day.stops.map(stop => {
+        const isDone = !!completedStops[stop.id];
+        const isVip = !!stop.isVip;
+        const cat = CATEGORY_META[stop.category] || CATEGORY_META.sightseeing;
+        const mapUrl = getGoogleMapsUrl(stop.name);
+
+        if (isVip) {
+          return `
+            <div class="timeline-item relative pl-12 pb-5">
+              <div class="timeline-line"></div>
+              <button
+                onclick="toggleStopComplete('${stop.id}', '${stop.name.replace(/'/g, "\\'")}')"
+                class="absolute left-1.5 top-3 z-10 w-8 h-8 rounded-full border-2.5 border-vipGold flex items-center justify-center transition-all crown-glow ${
+                  isDone ? 'bg-vipGold text-vipBlack' : 'bg-vipBlack text-vipGold'
+                }"
+                title="點擊標記完成"
+              >
+                <span class="text-sm font-black">${isDone ? '✓' : '👑'}</span>
+              </button>
+
+              <div class="vip-card rounded-2xl p-4 sm:p-5 transition-all relative overflow-hidden">
+                <div class="absolute -right-2 -bottom-2 text-5xl opacity-15 select-none">👑</div>
+
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                  <div class="flex items-center gap-2">
+                    <span class="font-pixel text-sm font-bold px-2.5 py-0.5 rounded-lg bg-vipGold text-vipBlack border border-vipBlack">
+                      ${stop.time}
+                    </span>
+                    <span class="text-[11px] font-pixel font-bold px-2.5 py-0.5 rounded-full border border-vipGold bg-vipBlack text-vipGold">
+                      ${cat.label}
+                    </span>
+                  </div>
+
+                  <a
+                    href="${mapUrl}"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center gap-1 text-[11px] font-bold px-2.5 py-1 rounded-lg bg-vipGold hover:bg-white text-vipBlack transition-colors"
+                  >
+                    <span>📍 巨蛋地圖</span>
+                  </a>
+                </div>
+
+                <h3 class="text-lg sm:text-xl font-black text-vipGold tracking-wide leading-snug ${isDone ? 'line-through opacity-75' : ''}">
+                  ${stop.name}
+                </h3>
+
+                <p class="text-xs sm:text-sm text-cream/90 mt-1.5 leading-relaxed">
+                  ${stop.note}
+                </p>
+
+                ${stop.catTip ? `
+                  <div class="mt-3 bg-vipBlack/85 border-2 border-dashed border-vipGold rounded-xl px-3 py-2 flex items-start gap-2">
+                    <span class="text-sm flex-shrink-0">👑</span>
+                    <p class="text-xs font-bold text-vipGold leading-relaxed">
+                      橘七應援叮嚀：${stop.catTip}
+                    </p>
+                  </div>
+                ` : ''}
+              </div>
+            </div>
+          `;
+        }
+
+        return `
+          <div class="timeline-item relative pl-12 pb-4">
+            <div class="timeline-line"></div>
+            <button
+              onclick="toggleStopComplete('${stop.id}', '${stop.name.replace(/'/g, "\\'")}')"
+              class="absolute left-2 top-3 z-10 w-7 h-7 rounded-full border-2.5 border-caramel flex items-center justify-center transition-all ${
+                isDone
+                  ? 'bg-matcha text-white shadow-[2px_2px_0px_#3D2C2E] scale-105'
+                  : 'bg-white text-transparent hover:bg-creamDark shadow-[2px_2px_0px_#3D2C2E]'
+              }"
+              title="點擊標記完成"
+            >
+              <span class="text-xs font-black">✓</span>
+            </button>
+
+            <div class="rounded-2xl border-2.5 border-caramel p-3.5 transition-all ${
+              isDone
+                ? 'bg-[#F3EFE8] opacity-80'
+                : 'bg-white shadow-[3px_3px_0px_#3D2C2E] hover:-translate-y-0.5'
+            }">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+                <div class="flex items-center gap-2">
+                  <span class="font-pixel text-sm font-bold px-2.5 py-0.5 rounded-lg bg-creamDark border-2 border-caramel text-caramel">
+                    ${stop.time}
+                  </span>
+                  ${stop.custom ? '<span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-caramel text-cream">已自訂</span>' : ''}
+                  <span class="text-[11px] font-bold px-2 py-0.5 rounded-full border border-caramel ${cat.bg} ${cat.text}">
+                    ${cat.label}
+                  </span>
+                </div>
+
+                <a
+                  href="${mapUrl}"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-1 text-[11px] font-bold px-2.5 py-1 rounded-lg bg-creamDark hover:bg-tangerine hover:text-white text-caramel border-2 border-caramel transition-colors"
+                >
+                  <span>📍 地圖</span>
+                </a>
+              </div>
+
+              <h3 class="text-base sm:text-lg font-extrabold text-caramel leading-snug ${isDone ? 'line-through decoration-2 decoration-tangerine' : ''}">
+                ${stop.name}
+              </h3>
+
+              ${stop.note ? `<p class="text-xs sm:text-sm text-caramelLight mt-1 leading-relaxed">${stop.note}</p>` : ''}
+
+              ${stop.catTip ? `
+                <div class="mt-2.5 bg-[#FFF6E5] border-2 border-dashed border-tangerine rounded-xl px-3 py-2 flex items-start gap-2">
+                  <span class="text-sm flex-shrink-0">🐱</span>
+                  <p class="text-xs font-bold text-tangerineDark leading-relaxed">
+                    橘七提醒：${stop.catTip}
+                  </p>
+                </div>
+              ` : ''}
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      const headerTextClass = day.isVipDay ? 'text-vipGold' : 'text-white';
+      const headerBadgeClass = day.isVipDay
+        ? 'bg-vipGold text-vipBlack border-vipGold'
+        : 'bg-caramel text-cream border-cream';
+
+      return `
+        <section class="pixel-card bg-cream rounded-3xl overflow-hidden pop-in">
+          <div class="${day.themeColor} ${headerTextClass} px-4 py-4 sm:px-6 border-b-3 border-caramel">
+            <div class="flex items-center justify-between gap-3">
+              <div>
+                <div class="flex items-center gap-2">
+                  <span class="font-pixel text-xs sm:text-sm ${headerBadgeClass} px-2.5 py-0.5 rounded-lg border font-bold">
+                    ${day.dayLabel}
+                  </span>
+                  <span class="font-bold text-xs sm:text-sm opacity-95">${day.date}</span>
+                </div>
+                <h2 class="font-pixel text-lg sm:text-xl font-bold mt-1.5 drop-shadow-[1px_1px_0px_#3D2C2E]">
+                  ${day.title}
+                </h2>
+              </div>
+
+              <div class="flex items-center gap-2.5">
+                <div class="hidden sm:block text-right">
+                  <span class="text-xs font-pixel bg-white/20 text-white px-2.5 py-1 rounded-xl border border-white/40">
+                    完成 ${dayDoneCount}/${dayTotalCount}
+                  </span>
+                </div>
+                <div
+                  onclick="triggerUploadForSlot('${day.mood}')"
+                  title="點擊可替換成你相簿裡的橘七照片！"
+                  class="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl bg-[#FFF9F0] border-2.5 ${day.isVipDay ? 'border-vipGold' : 'border-caramel'} p-1 shadow-[2px_2px_0px_#3D2C2E] flex-shrink-0 cursor-pointer hover:scale-105 transition-transform"
+                >
+                  ${renderAvatarContent(day.mood)}
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-3 ${day.isVipDay ? 'bg-vipGold text-vipBlack' : 'bg-white/95 text-caramel'} rounded-xl px-3 py-2 border-2 border-caramel text-xs font-bold flex items-center gap-2">
+              <span class="text-base">${day.isVipDay ? '👑' : (day.isCharterDay ? '🚐' : '🐾')}</span>
+              <span>${day.catBannerQuote}</span>
+            </div>
+          </div>
+
+          ${charterBannerHtml}
+
+          <div class="p-4 sm:p-6 pt-5">
+            ${stopsHtml}
+          </div>
+        </section>
+      `;
+    }
+
+    // Tab 2: Must-Eat Food Bucket List
+    function renderFoodBucketList() {
+      const cards = FOOD_LIST.map(item => {
+        const isEaten = !!completedStops[item.stopId];
+        const mapUrl = getGoogleMapsUrl(item.name);
+        return `
+          <div class="pixel-card bg-white rounded-2xl p-4 flex flex-col justify-between gap-3 ${isEaten ? 'bg-[#F3EFE8]' : ''}">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span class="font-pixel text-xs px-2.5 py-0.5 rounded-lg bg-tangerine text-white border border-caramel">
+                  ${item.day}
+                </span>
+                <span class="text-xs font-bold px-2 py-0.5 rounded-full bg-creamDark text-caramel border border-caramel">
+                  ${item.tag}
+                </span>
+              </div>
+              <h3 class="text-base font-extrabold text-caramel ${isEaten ? 'line-through text-caramelLight' : ''}">
+                ${item.name}
+              </h3>
+              <p class="text-xs text-caramelLight mt-1 leading-relaxed">${item.desc}</p>
+            </div>
+
+            <div class="flex items-center justify-between pt-2 border-t-2 border-dashed border-caramel/20">
+              <button
+                onclick="toggleStopComplete('${item.stopId}', '${item.name.replace(/'/g, "\\'")}')"
+                class="text-xs font-pixel font-bold px-3 py-1.5 rounded-xl border-2 border-caramel transition-colors ${
+                  isEaten ? 'bg-matcha text-white' : 'bg-creamDark text-caramel hover:bg-matcha hover:text-white'
+                }"
+              >
+                ${isEaten ? '✅ 已完食！' : '🍽️ 標記已吃'}
+              </button>
+              <a
+                href="${mapUrl}"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-xs font-bold text-tangerineDark hover:underline"
+              >
+                📍 開啟地圖 →
+              </a>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      return `
+        <section class="space-y-4 pop-in">
+          <div class="pixel-card bg-[#FFF0E5] rounded-3xl p-4 sm:p-5 flex items-center gap-4">
+            <div onclick="triggerUploadForSlot('food')" class="w-24 h-24 rounded-2xl bg-[#FFF9F0] border-2.5 border-caramel p-1 flex-shrink-0 cursor-pointer">
+              ${renderAvatarContent('food')}
+            </div>
+            <div>
+              <h2 class="font-pixel text-lg sm:text-xl font-bold text-caramel">🍤 橘七嚴選・11大必吃美食榜</h2>
+              <p class="text-xs sm:text-sm text-caramelLight mt-1">
+                從中部機場炸蝦飯糰、炭燒鰻富士、飛驒牛握壽司到水果大福，跟行程打卡自動同步！
+              </p>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            ${cards}
+          </div>
+        </section>
+      `;
+    }
+
+    // Tab 3: Hotel & Emergency SOS Info Card
+    function renderHotelsAndSos() {
+      const hotelCards = HOTELS_DATA.map(h => {
+        const mapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(h.mapQuery)}`;
+        return `
+          <div class="pixel-card bg-white rounded-3xl p-4 sm:p-5 space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="font-pixel text-xs font-bold px-3 py-1 rounded-full bg-tangerine text-white border-2 border-caramel">
+                🏨 ${h.stayDates}
+              </span>
+              <a
+                href="${mapUrl}"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="pixel-btn text-xs font-bold px-3 py-1 rounded-xl bg-creamDark hover:bg-tangerine hover:text-white text-caramel"
+              >
+                📍 開啟地圖導航
+              </a>
+            </div>
+
+            <div>
+              <h3 class="text-lg sm:text-xl font-black text-caramel">${h.nameTw}</h3>
+              <p class="text-sm font-bold text-tangerineDark mt-0.5">${h.nameJp}</p>
+              <p class="text-xs text-caramelLight">${h.nameEn}</p>
+            </div>
+
+            <div class="bg-creamDark/70 border-2 border-caramel rounded-2xl p-3 space-y-2 text-xs sm:text-sm">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <div>
+                  <span class="font-bold text-caramelLight block text-[11px]">日文地址（給包車司機 / 計程車 / VJW 填寫）：</span>
+                  <span class="font-bold text-caramel select-all">${h.addressJp}</span>
+                </div>
+                <button
+                  onclick="copyTextToClipboard('${h.addressJp}', '已複製地址！可貼給司機或導航')"
+                  class="pixel-btn self-start sm:self-center flex-shrink-0 bg-vipGold text-vipBlack font-pixel text-xs font-bold px-3 py-1.5 rounded-xl"
+                >
+                  📋 複製日文地址
+                </button>
+              </div>
+              <div class="pt-1 border-t border-caramel/20 flex flex-wrap items-center justify-between gap-2 text-xs">
+                <span class="text-caramelLight">英文：${h.addressEn}</span>
+                <span class="font-bold text-caramel">📞 ${h.phone}</span>
+              </div>
+            </div>
+
+            <p class="text-xs font-bold text-caramelLight bg-[#FFF6E5] px-3 py-2 rounded-xl border border-dashed border-tangerine">
+              🐱 橘七筆記：${h.note}
+            </p>
+          </div>
+        `;
+      }).join('');
+
+      const phraseCards = JAPANESE_PHRASES.map((p, i) => `
+        <div class="bg-white border-2.5 border-caramel rounded-2xl p-3.5 shadow-[3px_3px_0px_#3D2C2E] flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <span class="inline-block text-[10px] font-pixel px-2 py-0.5 rounded bg-matchaLight text-caramel border border-caramel mb-1">
+              ${p.tag}
+            </span>
+            <div class="text-base font-black text-caramel">${p.jp}</div>
+            <div class="text-xs font-bold text-caramelLight">${p.tw}</div>
+          </div>
+          <div class="flex items-center gap-2 self-end sm:self-center">
+            <button
+              onclick="openPhraseModal(${i})"
+              class="pixel-btn bg-tangerine text-white font-pixel text-xs font-bold px-3 py-1.5 rounded-xl"
+            >
+              🔍 放大出示
+            </button>
+            <button
+              onclick="copyTextToClipboard('${p.jp}', '已複製日文會話！')"
+              class="pixel-btn bg-creamDark text-caramel font-pixel text-xs font-bold px-2.5 py-1.5 rounded-xl"
+            >
+              📋 複製
+            </button>
+          </div>
+        </div>
+      `).join('');
+
+      const sosCards = EMERGENCY_CONTACTS.map(s => `
+        <div class="bg-white border-2.5 border-caramel rounded-2xl p-3.5 shadow-[3px_3px_0px_#3D2C2E]">
+          <div class="text-xs font-bold text-caramelLight">${s.title}</div>
+          <div class="font-pixel text-lg font-black text-[#D84315] my-0.5">${s.number}</div>
+          <div class="text-[11px] text-caramel">${s.desc}</div>
+        </div>
+      `).join('');
+
+      return `
+        <section class="space-y-6 pop-in">
+          <div class="space-y-4">
+            <h2 class="font-pixel text-lg sm:text-xl font-bold text-caramel flex items-center gap-2">
+              🏨 兩間住宿飯店資訊卡（一鍵複製地址）
+            </h2>
+            ${hotelCards}
+          </div>
+
+          <div class="space-y-3">
+            <h2 class="font-pixel text-lg sm:text-xl font-bold text-caramel flex items-center gap-2">
+              🗣️ 實用旅遊日文手指會話卡
+            </h2>
+            <div class="space-y-2.5">
+              ${phraseCards}
+            </div>
+          </div>
+
+          <div class="space-y-3">
+            <h2 class="font-pixel text-lg sm:text-xl font-bold text-caramel flex items-center gap-2">
+              🆘 日本緊急聯絡電話備忘
+            </h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              ${sosCards}
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function openPhraseModal(idx) {
+      const p = JAPANESE_PHRASES[idx];
+      if (!p) return;
+      currentModalJpText = p.jp;
+      document.getElementById('modal-jp-text').textContent = p.jp;
+      document.getElementById('modal-tw-text').textContent = p.tw;
+      document.getElementById('phrase-modal').classList.remove('hidden');
+    }
+
+    function closePhraseModal() {
+      document.getElementById('phrase-modal').classList.add('hidden');
+    }
+
+    function copyModalPhrase() {
+      copyTextToClipboard(currentModalJpText, '已複製日文句子！');
+    }
+
+    // Tab 4: JPY <-> TWD Converter & Trip Expense Tracker
+    function renderFinanceTracker() {
+      const totalJpy = expensesList.reduce((sum, item) => sum + Number(item.jpy || 0), 0);
+      const totalTwd = Math.round(totalJpy * exchangeRate);
+
+      const expenseRows = expensesList.length === 0
+        ? `<div class="text-center py-6 text-xs sm:text-sm font-bold text-caramelLight bg-creamDark/40 rounded-2xl border-2 border-dashed border-caramel/30">
+            還沒有記帳紀錄喔！買了 BIGBANG 周邊或吃了鰻魚飯快記一筆喵 🐾
+           </div>`
+        : expensesList.map((item, idx) => {
+            const twdVal = Math.round(item.jpy * exchangeRate);
+            const isVipCat = item.cat === 'VIP周邊';
+            return `
+              <div class="flex items-center justify-between gap-2 bg-white border-2 border-caramel rounded-2xl p-3 shadow-[2px_2px_0px_#3D2C2E]">
+                <div class="flex items-center gap-2.5 min-w-0">
+                  <span class="flex-shrink-0 text-[11px] font-pixel px-2 py-0.5 rounded-lg border border-caramel ${isVipCat ? 'bg-vipBlack text-vipGold' : 'bg-creamDark text-caramel'}">
+                    ${item.cat}
+                  </span>
+                  <span class="font-bold text-sm text-caramel truncate">${item.name}</span>
+                </div>
+                <div class="flex items-center gap-3 flex-shrink-0">
+                  <div class="text-right">
+                    <div class="font-pixel text-sm font-bold text-caramel">¥${Number(item.jpy).toLocaleString()}</div>
+                    <div class="text-[11px] font-bold text-tangerineDark">≈ NT$ ${twdVal.toLocaleString()}</div>
+                  </div>
+                  <button
+                    onclick="deleteExpenseItem(${idx})"
+                    class="w-7 h-7 rounded-lg bg-[#FFE5E5] hover:bg-[#FF8FA3] text-caramel border border-caramel text-xs font-bold"
+                    title="刪除紀錄"
+                  >
+                    ✕
+                  </button>
+                </div>
+              </div>
+            `;
+          }).join('');
+
+      return `
+        <section class="space-y-6 pop-in">
+          <div class="pixel-card bg-white rounded-3xl p-4 sm:p-5 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <h2 class="font-pixel text-lg sm:text-xl font-bold text-caramel">
+                💴 日幣 ⇄ 台幣即時換算機
+              </h2>
+              <div class="flex items-center gap-1.5 bg-creamDark px-2.5 py-1 rounded-xl border-2 border-caramel text-xs font-bold">
+                <span>匯率：1 JPY =</span>
+                <input
+                  id="rate-input"
+                  type="number"
+                  step="0.001"
+                  value="${exchangeRate}"
+                  onchange="updateExchangeRate(this.value)"
+                  class="w-16 bg-white border border-caramel rounded px-1.5 py-0.5 text-center font-pixel text-tangerineDark"
+                />
+                <span>TWD</span>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div class="bg-creamDark/60 p-3 rounded-2xl border-2 border-caramel">
+                <label class="block text-xs font-bold text-caramelLight mb-1">🇯🇵 日幣金額 (JPY ¥)</label>
+                <input
+                  id="jpy-calc-input"
+                  type="number"
+                  inputmode="decimal"
+                  placeholder="輸入日幣，例如 5000"
+                  oninput="convertJpyToTwd(this.value)"
+                  class="w-full bg-white border-2 border-caramel rounded-xl px-3 py-2 font-pixel text-lg font-bold text-caramel focus:outline-none focus:border-tangerine"
+                />
+              </div>
+              <div class="bg-[#FFF6E5] p-3 rounded-2xl border-2 border-caramel">
+                <label class="block text-xs font-bold text-caramelLight mb-1">🇹🇼 約合台幣 (TWD NT$)</label>
+                <input
+                  id="twd-calc-input"
+                  type="number"
+                  inputmode="decimal"
+                  placeholder="自動換算台幣"
+                  oninput="convertTwdToJpy(this.value)"
+                  class="w-full bg-white border-2 border-caramel rounded-xl px-3 py-2 font-pixel text-lg font-bold text-tangerineDark focus:outline-none focus:border-tangerine"
+                />
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="text-xs font-bold text-caramelLight">快選金額：</span>
+              ${[1000, 3000, 5000, 10000, 30000].map(amt => `
+                <button
+                  onclick="applyPresetJpy(${amt})"
+                  class="pixel-btn bg-creamDark hover:bg-tangerine hover:text-white text-caramel font-pixel text-xs font-bold px-2.5 py-1 rounded-xl"
+                >
+                  ¥${amt.toLocaleString()}
+                </button>
+              `).join('')}
+            </div>
+          </div>
+
+          <div class="pixel-card bg-cream rounded-3xl p-4 sm:p-5 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h2 class="font-pixel text-lg sm:text-xl font-bold text-caramel">
+                  📒 橘七旅遊記帳本
+                </h2>
+                <p class="text-xs text-caramelLight">資料自動保存在手機瀏覽器，血拼不超支！</p>
+              </div>
+              <div class="bg-vipBlack text-vipGold px-3.5 py-2 rounded-2xl border-2 border-caramel text-right">
+                <div class="text-[10px] text-cream/80">累計總花費</div>
+                <div class="font-pixel text-sm sm:text-base font-bold">
+                  ¥${totalJpy.toLocaleString()} <span class="text-xs text-cream"> (≈ NT$ ${totalTwd.toLocaleString()})</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-white border-2.5 border-caramel rounded-2xl p-3.5 space-y-3 shadow-[3px_3px_0px_#3D2C2E]">
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                <input
+                  id="exp-name"
+                  type="text"
+                  placeholder="品項（例：VIP周邊、鰻富士）"
+                  class="sm:col-span-1 bg-creamDark/50 border-2 border-caramel rounded-xl px-3 py-2 text-xs sm:text-sm font-bold text-caramel focus:outline-none focus:bg-white"
+                />
+                <select
+                  id="exp-cat"
+                  class="bg-creamDark/50 border-2 border-caramel rounded-xl px-3 py-2 text-xs sm:text-sm font-bold text-caramel focus:outline-none focus:bg-white"
+                >
+                  <option value="美食">🍜 美食</option>
+                  <option value="VIP周邊">👑 VIP周邊</option>
+                  <option value="伴手禮">🛍️ 伴手禮</option>
+                  <option value="交通">🚃 交通</option>
+                </select>
+                <input
+                  id="exp-jpy"
+                  type="number"
+                  inputmode="decimal"
+                  placeholder="日幣金額 ¥"
+                  class="bg-creamDark/50 border-2 border-caramel rounded-xl px-3 py-2 text-xs sm:text-sm font-pixel font-bold text-caramel focus:outline-none focus:bg-white"
+                />
+              </div>
+              <button
+                onclick="addExpenseEntry()"
+                class="w-full pixel-btn bg-tangerine hover:bg-tangerineDark text-white font-pixel font-bold py-2.5 rounded-xl text-sm"
+              >
+                ➕ 新增一筆記帳
+              </button>
+            </div>
+
+            <div class="space-y-2.5">
+              ${expenseRows}
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function updateExchangeRate(val) {
+      const num = parseFloat(val);
+      if (!isNaN(num) && num > 0) {
+        exchangeRate = num;
+        localStorage.setItem('nagoya_juqi_rate', String(exchangeRate));
+        showToast(`匯率已更新為 ${exchangeRate}`);
+        renderContent();
+      }
+    }
+
+    function convertJpyToTwd(jpyVal) {
+      const twdInput = document.getElementById('twd-calc-input');
+      const num = parseFloat(jpyVal);
+      if (isNaN(num)) {
+        twdInput.value = '';
+      } else {
+        twdInput.value = Math.round(num * exchangeRate);
+      }
+    }
+
+    function convertTwdToJpy(twdVal) {
+      const jpyInput = document.getElementById('jpy-calc-input');
+      const num = parseFloat(twdVal);
+      if (isNaN(num)) {
+        jpyInput.value = '';
+      } else {
+        jpyInput.value = Math.round(num / exchangeRate);
+      }
+    }
+
+    function applyPresetJpy(amt) {
+      const jpyInput = document.getElementById('jpy-calc-input');
+      if (jpyInput) {
+        jpyInput.value = amt;
+        convertJpyToTwd(amt);
+      }
+    }
+
+    function addExpenseEntry() {
+      const nameEl = document.getElementById('exp-name');
+      const catEl = document.getElementById('exp-cat');
+      const jpyEl = document.getElementById('exp-jpy');
+      const name = nameEl.value.trim();
+      const cat = catEl.value;
+      const jpy = parseFloat(jpyEl.value);
+
+      if (!name) {
+        showToast('請輸入消費項目名稱喔！');
+        return;
+      }
+      if (isNaN(jpy) || jpy <= 0) {
+        showToast('請輸入正確的日幣金額！');
+        return;
+      }
+
+      expensesList.unshift({ name, cat, jpy });
+      localStorage.setItem('nagoya_juqi_expenses', JSON.stringify(expensesList));
+      showToast(`已記帳：${name} ¥${jpy.toLocaleString()}`);
+      renderContent();
+    }
+
+    function deleteExpenseItem(idx) {
+      expensesList.splice(idx, 1);
+      localStorage.setItem('nagoya_juqi_expenses', JSON.stringify(expensesList));
+      showToast('已刪除該筆記帳紀錄');
+      renderContent();
+    }
+
+    // Tab 5: Packing & VIP Prep Checklist
+    function renderChecklist() {
+      const doneCount = DEFAULT_CHECKLIST.filter(i => checkedPrep[i.id]).length;
+      const itemsHtml = DEFAULT_CHECKLIST.map(item => {
+        const checked = !!checkedPrep[item.id];
+        const isVipItem = item.cat.includes('BIGBANG');
+        return `
+          <label
+            onclick="togglePrepItem('${item.id}')"
+            class="cursor-pointer flex items-start gap-3 p-3.5 rounded-2xl border-2.5 ${isVipItem ? 'border-vipGold bg-vipBlack text-cream' : 'border-caramel bg-white text-caramel'} transition-all ${
+              checked ? 'opacity-70' : 'shadow-[3px_3px_0px_#3D2C2E]'
+            }"
+          >
+            <div class="w-6 h-6 mt-0.5 rounded-lg border-2 ${isVipItem ? 'border-vipGold' : 'border-caramel'} flex items-center justify-center flex-shrink-0 ${
+              checked ? 'bg-matcha text-white' : (isVipItem ? 'bg-vipBlack' : 'bg-creamDark')
+            }">
+              ${checked ? '<span class="text-xs font-black">✓</span>' : ''}
+            </div>
+            <div class="flex-1">
+              <span class="inline-block text-[10px] font-pixel px-2 py-0.5 rounded ${isVipItem ? 'bg-vipGold text-vipBlack font-bold' : 'bg-creamDark text-caramel border border-caramel'} mb-1">
+                ${item.cat}
+              </span>
+              <p class="text-sm font-bold ${checked ? 'line-through opacity-75' : ''}">
+                ${item.text}
+              </p>
+            </div>
+          </label>
+        `;
+      }).join('');
+
+      return `
+        <section class="space-y-4 pop-in">
+          <div class="pixel-card bg-matchaLight rounded-3xl p-4 sm:p-5 flex items-center justify-between gap-4">
+            <div class="flex items-center gap-4">
+              <div onclick="triggerUploadForSlot('vip')" class="w-24 h-24 rounded-2xl bg-[#FFF9F0] border-2.5 border-caramel p-1 flex-shrink-0 cursor-pointer">
+                ${renderAvatarContent('vip')}
+              </div>
+              <div>
+                <h2 class="font-pixel text-lg sm:text-xl font-bold text-caramel">🎒 行前＆BIGBANG 應援清單</h2>
+                <p class="text-xs sm:text-sm text-caramelLight mt-1">
+                  皇冠手燈電池、包車資訊、12月高山保暖衣物逐項打勾！
+                </p>
+              </div>
+            </div>
+            <div class="font-pixel text-sm font-bold bg-white px-3 py-1.5 rounded-xl border-2 border-caramel flex-shrink-0">
+              ${doneCount}/${DEFAULT_CHECKLIST.length}
+            </div>
+          </div>
+
+          <div class="space-y-3">
+            ${itemsHtml}
+          </div>
+        </section>
+      `;
+    }
+
+    function renderContent() {
+      const container = document.getElementById('content-area');
+      if (activeMainTab === 'itinerary') {
+        const subStrip = renderDaySelectorStrip();
+        const daysHtml = activeDaySubTab === 'all'
+          ? ITINERARY_DATA.map(day => renderDayCard(day)).join('')
+          : (() => {
+              const target = ITINERARY_DATA.find(d => d.id === activeDaySubTab);
+              return target ? renderDayCard(target) : '';
+            })();
+        container.innerHTML = `<div class="space-y-5">${subStrip}${daysHtml}</div>`;
+      } else if (activeMainTab === 'food') {
+        container.innerHTML = renderFoodBucketList();
+      } else if (activeMainTab === 'hotels') {
+        container.innerHTML = renderHotelsAndSos();
+      } else if (activeMainTab === 'finance') {
+        container.innerHTML = renderFinanceTracker();
+      } else if (activeMainTab === 'checklist') {
+        container.innerHTML = renderChecklist();
+      }
+    }
+
+    window.onload = function () {
+      initCropperInteractions();
+      updateHeroAvatar();
+      updateProgressCounter();
+      renderContent();
+      // If JS executed properly in a real browser (Safari/Chrome), shrink the tip banner into a subtle dismissible bar
+      const tipBanner = document.getElementById('browser-tip-banner');
+      if (tipBanner) {
+        tipBanner.innerHTML = '✅ 互動模式已啟動！換好橘七貼圖後可按右上角「💾 匯出分享」傳給旅伴 <button onclick="this.parentElement.remove()" style="margin-left:8px;background:#F5D061;color:#1A1A1D;border:none;border-radius:6px;padding:1px 6px;font-weight:900;">知道了</button>';
+      }
+    };
+  </script>
+</body>
+</html>
